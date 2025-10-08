@@ -1,0 +1,48 @@
+body{
+    font-weight: 700;
+}
+.bonusra{
+    font-family: Proxima Nova Th, serif;
+    color: white;
+
+    background: #232323;
+    border-radius: 10px;
+
+    width: 398px;
+    height: 74px;
+
+    box-sizing: border-box;
+    padding-left: 1vh; padding-top: .5vh;
+
+    display: flex;
+    flex-direction: column;
+    
+    gap: 1vh;
+
+    position: absolute;
+    top:25.5%; right:1%;
+}
+.bonus_top{
+    display: flex;
+    align-items: center;
+    gap: .6vh;
+
+    span{
+        font-size: 19px;
+        font-weight: 700;
+    }
+    svg{
+        width: 1.9398642095053347vh;
+        height: 1.9398642095053347vh;
+    }
+}
+.bonus_bottom{
+    font-size: 18px;
+    
+    span{
+        font-weight: 500;
+    }
+    a{
+        font-weight: 300;
+    }
+}

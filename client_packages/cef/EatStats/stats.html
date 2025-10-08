@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <link rel="stylesheet" href="./assets/css/index.css">
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+    <link rel="stylesheet" href="./assets/font/stylesheet.css">
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+</head>
+
+<body>
+   <div id="app">
+    <transition name="modal">
+        <header>
+          <i class="fa fa-anchor" aria-hidden="true"></i>
+        <div class="hud_stats" v-if="active">
+
+            <div class="mappings text-map">
+                <div class="needs">
+                    <div class="eat">
+                        <div class="circle-progress eat-block"  >
+                            <div class="info">
+                                <img src="./assets/images/eat.svg" />
+                                <p>{{eat}}%</p>
+                            </div>
+                            <svg><circle/><circle class="eats" :style="{ strokeDasharray: `calc(6.28*.8987291666666668vw*${eat/48.91}) calc(13.28*.8987291666666668vw)`}"/></svg>
+                        </div>
+                    </div>
+                    <div class="water">
+                        <div class="circle-progress"  >
+                            <div class="info">
+                                <img src="./assets/images/waters.svg" />
+                                <p>{{water}}%</p>
+                            </div>
+                            <svg><circle/><circle class="water" :style="{ strokeDasharray: `calc(6.28*.8987291666666668vw*${water/48.91}) calc(13.28*.8987291666666668vw)`}"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <transition name="fade">
+      <div class="fade" v-if="active"></div>
+    </transition>
+  </div>
+
+    <!-- JS -->
+    <script src="./assets/js/jquery-3.2.1.min.js"></script>
+    <script src="./js/stats.js"></script>
+    <script src="./assets/js/noty.min.js"></script>
+    <!--  -->
+</body>
+</html>

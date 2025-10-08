@@ -1,0 +1,225 @@
+.autoschool {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: #fff;
+    position: absolute;
+    width: 52.5521vw;
+    height: 31.5625vw;
+    background: #19192d;
+    left: 50%;
+    top: 50%;
+    border-radius: .75vw;
+    transform: translate(-50%, -50%);
+}
+.autoschool header { 
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: #fff;
+    position: relative;
+    font-size: .8vw;
+    text-align: center;
+    padding-top: 1vw;
+    padding-bottom: 1vw;
+}
+.autoschool .autoschool_line {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: #fff;
+    position: relative;
+    background: #f79502;
+    width: 3vw;
+    height: .15vw;
+    margin-left: auto;
+    margin-right: auto; 
+    border-radius: .25vw;
+    margin-top: .5vw;
+}
+.autoschool .autoschool_list  {
+    overflow-x: hidden;
+    overflow-y: overlay;
+    position: relative;
+    height: 25vw;
+}
+.autoschool .autoschool_list::-webkit-scrollbar {
+    width: .42vw;
+}
+.autoschool .autoschool_list::-webkit-scrollbar-track {
+    width: .42vw;
+    border-radius: .14vw;
+    background-color: #383838;
+}
+.autoschool .autoschool_list::-webkit-scrollbar-thumb {
+    width: .42vw;
+    background: linear-gradient(180deg, #f9b345 0%, #f79502 100%);
+    border-radius: .14vw;
+}
+.autoschool .autoschool_list.hidden {
+    padding-right: 0px;
+}
+.autoschool .autoschool_list.hidden::-webkit-scrollbar {
+    width: 0px;
+    height: 0px;
+}
+.autoschool .autoschool_list.hidden::-webkit-scrollbar-track {
+    width: 0px;
+    height: 0px;
+}
+.autoschool .autoschool_list.hidden::-webkit-scrollbar-thumb {
+    width: 0px;
+    height: 0px;
+}
+.autoschool .autoschool_list.dark::-webkit-scrollbar-track {
+    background-color: #0E1827;
+}
+.autoschool .autoschool_list.dark::-webkit-scrollbar-thumb {
+    background: rgba(55, 61, 74, 0.67);;
+}
+.autoschool .autoschool_list .autoschool_list_block {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    position: relative;
+    margin-left: 1vw;
+    width: 19.5vw;
+    font-size: 1.1vh;
+    white-space: nowrap;
+}
+.autoschool_list_block_boxes {
+    display: flex;
+    flex-direction: column;
+}
+.autoschool_list_block_boxes_box {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    position: relative;
+    width: auto;
+    height: 1.8229vw;
+    display: flex;
+    margin-left: 1vw;
+    left: -1vw; 
+}
+.autoschool_list_block_boxes_box_item {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    width: 0.9229vw;
+    height: 0.9229vw;
+    border-radius: .21vw;
+    background: rgba(20,20,20, 72%);
+    transition: background .2s;
+}
+.autoschool_list_block_boxes_box_item.active {
+    background: #f79502;
+}
+.autoschool_list_block_boxes_box_text { 
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    white-space: nowrap;
+    color: fff;
+    font-size: .70vw;
+    position: relative;
+    margin-top: .1vw;
+    margin-bottom: auto;
+    margin-left: 0.4vw;
+}
+.autoschool_button0 {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    width: 10vw;
+    top: 0vw;
+    height: 2vw;
+    text-align: center;
+    line-height: 2vw;
+    border-radius: .25vw;
+    background: #f79502;
+    transition: transform .5s;
+    font-size: .75vw;
+}
+.autoschool_button0:hover {
+    transform: scale(1.1);
+}
+.autoschool_button {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    position: relative;
+    margin-left: 15vw;
+    margin-right: auto;
+    width: 10vw;
+    top: 2.45vw;
+    height: 2vw;
+    text-align: center;
+    line-height: 2vw;
+    border-radius: .25vw;
+    background: #4ad424;
+    transition: transform .5s;
+    font-size: .75vw;
+}
+.autoschool_button:hover {
+    transform: scale(1.1);
+}
+.autoschool_button2 {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    position: relative;
+    margin-left: auto;
+    margin-right: 15vw;
+    width: 10vw;
+    top: 0.45vw;
+    height: 2vw;
+    text-align: center;
+    line-height: 2vw;
+    border-radius: .25vw;
+    background: #d4a124;
+    transition: transform .5s;
+    font-size: .75vw;
+}
+.autoschool_button2:hover {
+    transform: scale(1.1);
+}
+.autoschool_button3 {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    width: 10vw;
+    top: 0vw;
+    height: 2vw;
+    text-align: center;
+    line-height: 2vw;
+    border-radius: .25vw;
+    background: #f79502;
+    transition: transform .5s;
+    font-size: .75vw;
+}
+.autoschool_button3:hover {
+    transform: scale(1.1);
+}
+.autoschool_button4 {
+    font-family: var(--IntegratedFont),sans-serif;
+    font-weight: 500;
+    color: fff;
+    position: relative;
+    margin-left: 47vw;
+    margin-right: auto;
+    width: 5vw;
+    top: -3.15vw;
+    height: 1.5vw;
+    text-align: center;
+    line-height: 1.5vw;
+    border-radius: .35vw;
+    background: #b01e0e;
+    transition: transform .5s;
+    font-size: .75vw;
+}
+.autoschool_button4:hover {
+    transform: scale(1.1);
+}

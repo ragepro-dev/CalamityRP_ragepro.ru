@@ -1,0 +1,271 @@
+@import url('https://fonts.cdnfonts.com/css/inter');
+
+body {
+    user-select: none;
+    overflow: hidden;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+}
+
+.content-block.center {
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+.header {
+    z-index: 1;
+    position: absolute;
+    left: 108vh;
+    top: 24.4vh;
+}
+.carmarket {
+    position: absolute;
+    left: 67vh;
+    bottom: 21vh;
+    padding-top: .0.7vh;
+    padding-bottom: 52.0vh;
+    padding-left: 1vh;
+    display: flex;
+    flex-direction: column;
+    gap: 1.3vh;
+    background: hsla(0,0%,7%,.9);
+    border-radius: 10px;
+    width: 42vh;
+    height: fit-content;
+}
+
+.carmarket_vehicle-image {
+    position: absolute;
+    left: 1.2vh;
+    bottom: 32vh;
+    padding: 0.1vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    width: 17.5vh;
+    height: auto;
+}
+
+.carmarket_vehicle-image img {
+    display: block;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.carmarket h1 {
+    font-size: 1.4vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+    height: 0;
+}
+
+.carmarket_inform {
+    height: fit-content;
+}
+
+.carmarket_inform_text {
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-carname {
+    position: absolute;
+    bottom: 48.6vh;
+    padding-left: 15.0vh;
+    color: #BDBDBD;
+    font-size: 1.6vh;
+    font-weight: 500;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-spec {
+    position: absolute;
+    bottom: 29vh;
+    padding-left: 14.6vh;
+    font-size: 1.6vh;
+    font-weight: 500;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-spec1 {
+    position: absolute;
+    bottom: 24.8vh;
+    padding-left: 15.0vh;
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-spec2 {
+    position: absolute;
+    bottom: 22.8vh;
+    padding-left: 15.2vh;
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-spec3 {
+    position: absolute;
+    bottom: 20.8vh;
+    padding-left: 16.6vh;
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-spec4 {
+    position: absolute;
+    bottom: 18.8vh;
+    padding-left: 18.0vh;
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-seller {
+    position: absolute;
+    bottom: 42.2vh;
+    left: 21.6vh;
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-price {
+    position: absolute;
+    bottom: 40.4vh;
+    left: 21.6vh;
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.carmarket_inform_text-button1 {
+    position: absolute;
+    bottom: -5px;
+    left: 51%;
+    transform: translate(-51%, 100%);
+    width: 100%;
+    display: flex;
+}
+
+.carmarket_inform_text-button2 {
+    position: absolute;
+    bottom: 40.4vh;
+    left: 21.6vh;
+    color: #BDBDBD;
+    font-size: 1.2vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+
+.carmarket_inform_text span {
+    height: 0;
+}
+
+.carmarket p {
+    margin-top: -.7vh;
+    height: 0;
+    font-size: 1.4vh;
+    font-weight: 400;
+    letter-spacing: 0.0079vh;
+}
+
+.yk-btn {
+    position: absolute;
+    display: inline-flex;
+    top: -4.7vh;
+    left: 16vh;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 25px;
+    color: #fff;
+    background: hsla(0,0%,7%,.9);
+    border: 0px solid #010101;
+    border-radius: 6px;
+}
+.yk-btn.p-10 {
+    padding: 10px;
+}
+.yk-btn.p-5-10 {
+    padding: 5px 10px;
+}
+.yk-btn.p-5-15 {
+    padding: 5px 15px;
+}
+.yk-btn.p-10-15 {
+    padding: 10px 15px;
+}
+.yk-btn.p-5 {
+    padding: 5px;
+}
+.yk-btn.p-15 {
+    padding: 15px;
+}
+.yk-btn.s-12 {
+    font-size: 12px;
+}
+.yk-btn.s-14 {
+    font-size: 14px;
+}
+.yk-btn.s-15 {
+    font-size: 15px;
+}
+.yk-btn.s-16 {
+    font-size: 16px;
+}
+.yk-btn.s-18 {
+    font-size: 18px;
+}
+.yk-btn:hover {
+    background: #00BBFF;
+}
+
+.yk-btn.red {
+    background: linear-gradient(270deg, #FF005C 0%, #FA0101 100%);
+}
+.yk-btn.red:hover {
+    box-shadow: -2px 1px 31px rgba(255, 15, 0, 0.46);
+}
+.yk-btn.orange {
+    background: linear-gradient(270deg, #FFB800 0%, #FA5C01 100%);
+}
+.yk-btn.orange:hover {
+    box-shadow: -2px 1px 31px rgba(255, 122, 0, 0.46);
+}
+.yk-btn.purple {
+    background: linear-gradient(270deg, #AC43FF 0%, #4232FF 100%);
+}
+.yk-btn.purple:hover {
+    box-shadow: -2px 1px 31px #4232FF;
+}
+.yk-btn.green {
+    background: linear-gradient(270deg, #00CE3A 0%, #BDFF00 100%);
+}
+.yk-btn.green:hover {
+    box-shadow: -2px 1px 31px rgba(51, 255, 0, 0.46);
+}
+
+.yk-btn:disabled, .yk-btn[disabled] {
+    opacity: 0.7;
+    box-shadow: none !important;
+}
+
+.yk-btn-h-list > button {
+    margin-left: 10px;
+}
+.yk-btn-h-list > button:first-child {
+    margin-left: 0px;
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+	<title>DrivingSchool Menu</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+	<link rel="stylesheet" href="./css/autoschool.css">
+	<link rel="stylesheet" href="./fonts/stylesheet.css">
+<style>
+	[v-cloak] {
+		display: none;
+	}
+</style>
+<body style="background-image: url(122.png);--IntegratedFont: ProximaNova;">
+	<div v-show="active" v-cloak class="autoschool">
+		<header>Сдача теста {{timer}}<div class="autoschool_line"></div></header>
+		<div v-show="page == 1" class="autoschool_list">
+			
+			<div class="autoschool_list_block">
+				<h3>Какова максимальная скорость т/с по городу?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(0, 0)" :class="{ active: answers[0] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">100 км/ч</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(0, 1)" :class="{ active: answers[0] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">60 км/ч</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(0, 2)" :class="{ active: answers[0] == 2 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Без ограничений</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>Что нужно делать при тумане?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(5, 0)" :class="{ active: answers[5] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Вызвать эвакуатор</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(5, 1)" :class="{ active: answers[5] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Выйти из авто и идти пешком</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(5, 2)" :class="{ active: answers[5] == 2 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Снизить скорость и включить фары</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(5, 3)" :class="{ active: answers[5] == 3 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Ехать как можно быстрее</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>В каком случае стоит пристёгивать ремень безопасности?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(1, 0)" :class="{ active: answers[1] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">В любом случае</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(1, 1)" :class="{ active: answers[1] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">При сотруднике полиции</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(1, 2)" :class="{ active: answers[1] == 2 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Когда захочу</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>С какой стороны разрешён обгон на дороге?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(4, 0)" :class="{ active: answers[4] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">С левой</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(4, 1)" :class="{ active: answers[4] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Верны оба пункта</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(4, 2)" :class="{ active: answers[4] == 2 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">С правой</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>Разрешён разворот или остановка Т/С в туннеле?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(2, 0)" :class="{ active: answers[2] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Нет</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(2, 1)" :class="{ active: answers[2] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Да</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>Что можно сделать, чтобы сократить расход бензина?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(7, 0)" :class="{ active: answers[7] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Выйти из машины</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(7, 1)" :class="{ active: answers[7] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Заглушить двигатель</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(7, 2)" :class="{ active: answers[7] == 2 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Закрыть машину</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(7, 3)" :class="{ active: answers[7] == 3 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Починить машину</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>Какое движение установлено в штате?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(3, 0)" :class="{ active: answers[3] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Левостороннее</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(3, 1)" :class="{ active: answers[3] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Правостороннее</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>Разрешается ли Вам двигаться со слишком маленькой скоростью?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(6, 0)" :class="{ active: answers[6] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Разрешается, если я не создаю помех другим участникам движения</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(6, 1)" :class="{ active: answers[6] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Нет</div>
+					</div>
+				</div>
+			</div>
+			<div class="autoschool_list_block">
+				<h3>Разрешена ли парковка на тротуаре?</h3>
+				<div class="autoschool_list_block_boxes">
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(8, 0)" :class="{ active: answers[8] == 0 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Всегда да</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(8, 1)" :class="{ active: answers[8] == 1 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Если сотрудник полиции разрешит</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(8, 2)" :class="{ active: answers[8] == 2 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Всегда нет</div>
+					</div>
+					<div class="autoschool_list_block_boxes_box">
+						<div @click="setAnswer(8, 3)" :class="{ active: answers[8] == 3 }" class="autoschool_list_block_boxes_box_item"></div>
+						<div class="autoschool_list_block_boxes_box_text">Только в экстренных ситуациях</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+		<div v-show="page == 2" class="autoschool_list">
+			
+<div class="autoschool_list_block">
+    <h2>Скорость движения</h2>
+    <p>1) Максимально разрешенная скорость движения в городе - 60 км/ч.</p>
+    <p>2) Максимально разрешенная скорость движения за городом - без ограничений.</p>
+    
+    <h2>Парковка и стоянка транспортных средств</h2>
+    <p>1) Стоянка и парковка наземных безрельсовых транспортных средств разрешается на правой стороне дороги - обочине.</p>
+    <p>2) Фотографии разметок, описание парковочных мест есть на оф. сайте автошколы.</p>
+    <p>3) В случае аварийной остановки следует толкать транспортное средство до обочины.</p>
+    <p>4) Стоянка и парковка запрещена на трамвайных путях, железнодорожных переездах, в тоннелях, а также на мостах, эстакадах и путепроводах.</p>
+    
+    <h2>Обгон</h2>
+    <p>1) Запрещено осуществлять обгон транспортных средств в населенных пунктах.</p>
+    <p>2) Обгон разрешен по встречной полосе, но при условии, что на данной полосе не движутся транспортные средства и дорога двухполосная.</p>
+    <p>3) Обгон запрещается в тоннелях, на мостах, железнодорожных переездах, эстакадах, путепроводах.</p>
+    <p>4) Обгон запрещается также на перекрестке, опасных поворотах и участках с ограниченной зоной видимости.</p>
+    <p>5) Водитель обгоняемого транспортного средства обязан двигаться с прежней скоростью и не препятствовать обгону.</p>
+    
+    <h2>Обязанности водителя</h2>
+    <p>1) Иметь при себе паспорт, документы на автомобиль и водительские права.</p>
+    <p>2) Убедиться в исправности транспортного средства.</p>
+    <p>3) Останавливаться по требованию сотрудника полиции или ФИБ.</p>
+    <p>4) Пристегиваться в любом случае.</p>
+    <p>5) За рулем находиться исключительно в трезвом виде.</p>
+    <p>6) Пропускать пешеходов, пересекающих проезжую часть на пешеходном переходе.</p>
+    
+    <h2>Запреты участников дорожного движения</h2>
+    <p>1) Ездить по газонам, тротуарам, железнодорожным путям.</p>
+    <p>2) Останавливаться на проезжей части.</p>
+    <p>3) Ездить за рулем транспортного средства в наркотическом или алкогольном опьянении.</p>
+</div>
+
+
+		</div>
+		<div v-show="page == 0" @click="Close()" class="autoschool_button4">Закрыть</div>
+		<div v-show="page == 2" @click="MainPage()" class="autoschool_button3">Вернуться</div>
+		<div v-show="page == 1" @click="doneTest()" class="autoschool_button0">Завершить тест</div>
+		<div v-show="page == 0" @click="buyTest()" class="autoschool_button">Купить тест</div>
+		<div v-show="page == 0" @click="CheckRules()" class="autoschool_button2">Изучить правила</div>
+	</div>
+	<script src="./js/autoschool.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "marker_color": {
+    "Red": 255,
+    "Green": 255,
+    "Blue": 255,
+    "Alpha": 120
+  },
+  "marker_type": 29,
+  "marker_scale": 1.0,
+  "command_create": "createbusinessinfo",
+  "admin_lvl": 10
+}

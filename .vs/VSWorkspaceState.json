@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\dotnet",
+    "\\dotnet\\resources",
+    "\\dotnet\\resources\\NeptuneEvo",
+    "\\dotnet\\resources\\NeptuneEvo\\Core",
+    "\\dotnet\\resources\\NeptuneEvo\\VehicleModel",
+    "\\dotnet\\resources\\NeptuneEvo\\World",
+    "\\dotnet\\resources\\NeptuneEvo\\World\\PayDayBonus",
+    "\\src_client",
+    "\\src_client\\business"
+  ],
+  "PreviewInSolutionExplorer": false
+}

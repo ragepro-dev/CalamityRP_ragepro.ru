@@ -1,0 +1,7 @@
+{
+  "invited_code_length": 6,
+  "invited_code_pattern": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+  "max_players_in_crew": 100,
+  "max_alert_markers": 3,
+  "alert_marker_duration": 7000
+}

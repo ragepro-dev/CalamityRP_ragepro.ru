@@ -1,0 +1,27 @@
+﻿[
+  {
+    "Price": 249999,
+    "GiveRb": 24999,
+    "GiveMoney": 15000000
+  },
+  {
+    "Price": 29999,
+    "GiveRb": 2999,
+    "GiveMoney": 5000000
+  },
+  {
+    "Price": 49999,
+    "GiveRb": 4999,
+    "GiveMoney": 7500000
+  },
+  {
+    "Price": 69999,
+    "GiveRb": 6999,
+    "GiveMoney": 10000000
+  },
+  {
+    "Price": 99999,
+    "GiveRb": 9999,
+    "GiveMoney": 15000000
+  }
+]

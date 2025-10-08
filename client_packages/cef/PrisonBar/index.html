@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/prison.css">
+    <title>Prison Menu Bar</title>
+</head>
+<body>
+    <div id="prison" v-if="Opened">
+        <div class="prison">
+            <h1>Вы находитесь в тюрьме за нарушение закона.</h1>
+            <div class="prison_inform">
+                <div class="prison_inform_text">
+                    <span>Посадил:</span><span style="color: #FFF;">   {{prisonplayer}}</span>
+                </div>
+                    <div class="prison_inform_text">
+                    <span>Причина:</span><span style="color: #FFF;">   {{prisonreason}}</span>
+                </div>
+                <div class="prison_inform_text">
+                    <span>Осталось:</span><span style="color: #FFF;">   {{prisontime}} минут</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+    <script src="./js/prison.js"></script>
+</body>
+</html>

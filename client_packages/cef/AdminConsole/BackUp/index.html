@@ -1,0 +1,38 @@
+<html>
+<head>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <link rel="stylesheet" type="text/css" href="css/fonts.css" media="screen">
+    <link rel="stylesheet" type="text/css" href="css/help.css" media="screen">
+    <link rel="stylesheet" type="text/css" href="css/style.css" media="screen">
+    <link rel="stylesheet" type="text/css" href="css/rangeslider.css" media="screen" />
+    <link rel="stylesheet" type="text/css" href="css/notify.css" media="screen">
+
+    <script src="js/rage-rpc.min.js"></script>
+    <script src="js/jquery.js"></script>
+    <script src="js/vue.js"></script>
+    <script src="js/vuex.js"></script>
+    <script src="js/vue-color.min.js"></script>
+    <script src="js/preventSelection.js"></script>
+    <script src="js/binderKeyInfo.js"></script>
+    <script src="js/rangeslider.min.js"></script>
+    <script src="js/arc-progress.min.js"></script>
+    <script src="js/notify.js"></script>
+
+    <meta charset="utf-8" />
+</head>
+<body scroll="no" style="overflow: hidden;">
+
+    <script>function dynamicScriptLoad(a) {
+        var b = document.createElement("script");
+        b.setAttribute("src", a + "?r=" + Math.random()), document.head.appendChild(b);
+      }
+      function dynamicStyleLoad(a) {
+        var b = document.createElement("link");
+        b.setAttribute("rel", "stylesheet"), b.setAttribute("type", "text/css"), b.setAttribute("href", a + "?r=" + Math.random()), document.head.appendChild(b);
+      }
+      dynamicScriptLoad("js/serverAPI.js"),
+      dynamicScriptLoad("js/console.js"),
+      dynamicStyleLoad("css/console.css");
+      </script>
+</body>
+</html>

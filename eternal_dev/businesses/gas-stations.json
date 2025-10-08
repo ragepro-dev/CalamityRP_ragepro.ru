@@ -1,0 +1,71 @@
+{
+  "default_type": "LimitedLtd",
+  "station_types": {
+    "18": "LimitedLtd",
+    "19": "Ron",
+    "20": "XEro",
+    "21": "GlobeOil",
+    "22": "LimitedLtd",
+    "23": "GlobeOil",
+    "24": "Ron",
+    "25": "LimitedLtd",
+    "26": "Ron",
+    "27": "Ron",
+    "28": "XEro",
+    "29": "LimitedLtd",
+    "30": "Ron",
+    "31": "XEro",
+    "32": "Ron",
+    "33": "LimitedLtd",
+    "34": "GlobeOil",
+    "35": "Ron"
+  },
+  "petrol_types": {
+    "Regular": {
+      "name": "Regular",
+      "price": 10
+    },
+    "Plus": {
+      "name": "Plus",
+      "price": 15
+    },
+    "Premium": {
+      "name": "Premium",
+      "price": 25
+    },
+    "Diesel": {
+      "name": "Diesel",
+      "price": 7
+    },
+    "Electro": {
+      "name": "Electro",
+      "price": 3
+    }
+  },
+  "products": [
+    {
+      "name": "Канистра",
+      "price": 1500,
+      "itemId": 2,
+      "count": 1
+    },
+    {
+      "name": "Ключ",
+      "price": 700,
+      "itemId": 194,
+      "count": 194
+    },
+    {
+      "name": "Пиво",
+      "price": 210,
+      "itemId": 4,
+      "count": 1
+    },
+    {
+      "name": "Хот-Дог",
+      "price": 325,
+      "itemId": 7,
+      "count": 1
+    }
+  ]
+}

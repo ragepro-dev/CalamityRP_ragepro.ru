@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="fonts/font/stylesheet.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700" rel="stylesheet">
+</head>
+<style>
+    [v-cloak] {
+        display: none;
+    }
+</style>
+
+<body>
+    <div v-cloak v-if="active" class="tradeprops">
+        <div class="tradeprops_left">
+            <div @click="isShowCategories = !isShowCategories" class="tradeprops_left_header">
+                {{PropsNames[selectedType]}}
+            </div>
+            <div v-if="isShowCategories" class="tradeprops_left_header_list">
+                <div v-if="index != 0" @click="SelectType(index)" v-for="(item, index) in PropsNames" class="tradeprops_left_header_list_item">
+                    {{item}}
+                </div>
+            </div>
+            <div v-show="selectedType == 0">
+                <div class="tradeprops_left_picture"></div>
+				<div class="tradeprops_left_textinfo">Выберите тип и имущество, которым хотите обменяться</div>
+                <svg class="tradeprops_load" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="margin:auto;display:block;" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid"> <circle cx="86" cy="50" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.875s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.875s"></animate> </circle><circle cx="75.45584412271572" cy="75.45584412271572" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.75s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.75s"></animate> </circle><circle cx="50" cy="86" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.625s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.625s"></animate> </circle><circle cx="24.54415587728429" cy="75.45584412271572" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.5s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.5s"></animate> </circle><circle cx="14" cy="50.00000000000001" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.375s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.375s"></animate> </circle><circle cx="24.544155877284282" cy="24.54415587728429" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.25s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.25s"></animate> </circle><circle cx="49.99999999999999" cy="14" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.125s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.125s"></animate> </circle><circle cx="75.4558441227157" cy="24.544155877284282" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="0s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="0s"></animate> </circle> </svg>
+				<div @click="Cancel()" class="tradeprops_left_btngo hovered">Отмена</div>
+            </div>
+			<div v-if="selectedType == 3">
+				<div style="height: 12vw;" class="tradeprops_left_picture">
+					<a>Фасад:</a>
+					<img :src="getPicture('business', data.Businesses[selectedData])" class="tradeprops_img">
+                </div>
+
+				<div class="tradeprops_leftinfo">
+					<a>Недвижимость:</a>
+					<p>{{ data.Businesses[selectedData].Name }} #{{ data.Businesses[selectedData].Id }}</p>
+				</div>
+				<div class="tradeprops_leftinfo right">
+					<a>Гос.цена:</a>
+					<p>${{ data.Businesses[selectedData].Price | formatThousands }}</p>
+				</div>
+			</div>
+			<div v-if="selectedType == 2">
+				<div style="height: 12vw;" class="tradeprops_left_picture">
+					<a>Фасад:</a>
+					<img :src="getPicture('houseExterior', data.Houses[selectedData])" class="tradeprops_img">
+                </div>
+				<div class="tradeprops_pichousetype">
+					<a>Интерьер:</a>
+					<img :src="getPicture('houseInterior', data.Houses[selectedData])" class="tradeprops_img">
+				</div>
+				<div class="tradeprops_leftinfo">
+					<a>Недвижимость:</a>
+					<p>{{ data.Houses[selectedData].Name }} #{{ data.Houses[selectedData].Id }}</p>
+				</div>
+				<div class="tradeprops_leftinfo right">
+					<a>Гос.цена:</a>
+					<p>${{ data.Houses[selectedData].Price | formatThousands }}</p>
+				</div>
+				<div class="tradeprops_infosmall">
+					<a>Гаражных мест: <b>{{ data.Houses[selectedData].Garage }}</b></a>
+				</div>
+				<div class="tradeprops_infosmall right">
+					<a>Тип: <b>{{ data.Houses[selectedData].Type }}</b></a>
+				</div>
+			</div>
+            <div v-if="selectedType == 1">
+                <div class="tradeprops_left_picture">
+					<div class="tradeprops__controls">
+						<div @click="FlippingData('left')" class="tradeprops__controls-button left">
+							<span v-html="svg['arrow-switch']"></span>
+						</div>
+						<div @click="FlippingData('right')" class="tradeprops__controls-button right">
+							<span v-html="svg['arrow-switch']"></span>
+						</div>
+					</div>
+
+					<img class="tradeprops__vehicle-picture" :src="getPicture('vehicle', data.Vehicles[selectedData])" alt="">
+
+					<div class="tradeprops_left_probeg">
+						<svg fill="#2f3133" width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+						  <rect width="16" height="16" id="icon-bound" fill="none" />
+						  <path d="M16,16L13,0H9v1H7V0H3L0,16h7v-4h2v4H16z M7,3h2v2H7V3z M7,10V7h2v3H7z" />
+						</svg>
+						{{ data.Vehicles[selectedData].Mile }} км
+					</div>
+                </div>
+                <h1>{{ data.Vehicles[selectedData].Name }}</h1>
+                <div class="tradeprops_left_properties">
+                    <a>Рег. номер: <b>{{ data.Vehicles[selectedData].Number }}</b></a>
+                </div>
+                <div class="tradeprops_left_tabs">
+                    <header>Технический тюнинг</header>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ data.Vehicles[selectedData].Tun.Engine }}</p>
+                        <svg fill="#2f3133" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve"> <g> <g> <path d="M490.667,170.667h-33.685c-9.451,0-17.771,6.229-20.459,15.275L415.787,256h-2.304l-9.216-27.989 c-2.901-8.768-11.051-14.677-20.267-14.677h-42.667V192c0-11.776-9.536-21.333-21.333-21.333h-42.667v-21.333h21.333 c11.797,0,21.333-9.557,21.333-21.333V64c0-11.776-9.536-21.333-21.333-21.333H128c-11.797,0-21.333,9.557-21.333,21.333v64 c0,11.776,9.536,21.333,21.333,21.333h21.333v21.333h-64C73.536,170.667,64,180.224,64,192v85.333H42.667V256 c0-11.776-9.536-21.333-21.333-21.333C9.536,234.667,0,244.224,0,256v85.333c0,11.776,9.536,21.333,21.333,21.333 c11.797,0,21.333-9.557,21.333-21.333V320H64v42.667c0,3.157,0.704,6.272,2.069,9.131l30.315,64 c3.52,7.445,11.008,12.203,19.264,12.203h257.131c7.531,0,14.507-3.989,18.347-10.453l19.093-32.213h6.997l19.904,50.496 c3.243,8.149,11.115,13.504,19.861,13.504h33.685c11.797,0,21.333-9.557,21.333-21.333V192 C512,180.224,502.464,170.667,490.667,170.667z"/> </g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g> </svg>
+                    </div>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ data.Vehicles[selectedData].Tun.Turbo }}</p>
+                        <svg width="800px" height="800px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"> <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->  <g id="🔍-Product-Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="ic_fluent_fast_acceleration_24_filled" fill="#2f3133" fill-rule="nonzero"> <path d="M13.5,4 C18.1944204,4 22,7.80557963 22,12.5 C22,17.1944204 18.1944204,21 13.5,21 C11.7093093,21 10.0479491,20.44627 8.67780699,19.5006976 L1.75160796,19.5 C1.3373944,19.5 1.00160796,19.1642136 1.00160796,18.75 C1.00160796,18.3703042 1.28376184,18.056509 1.6498374,18.0068466 L1.75160796,18 L7.01990787,18.0010304 C6.62851175,17.5404282 6.28534977,17.037562 5.99822893,16.5002389 L3.74707239,16.5 C3.33285883,16.5 2.99707239,16.1642136 2.99707239,15.75 C2.99707239,15.3703042 3.27922627,15.056509 3.64530184,15.0068466 L3.74707239,15 L5.37393288,15.0010888 C5.13084253,14.210349 5,13.3704544 5,12.5 C5,10.402483 5.75974498,8.48241393 7.01905844,6.99996934 L2.75,7 C2.33578644,7 2,6.66421356 2,6.25 C2,5.87030423 2.28215388,5.55650904 2.64822944,5.50684662 L2.75,5.5 L8.67681753,5.49998537 C10.0471492,4.55399661 11.7088782,4 13.5,4 Z M14.6544509,14.7161265 C14.3091329,14.8963078 13.916463,14.998178 13.5,14.998178 C13.0879377,14.998178 12.6991682,14.8984493 12.3565116,14.721812 L11.2606292,15.8176918 C11.9003034,16.2513288 12.6721536,16.5046518 13.5031705,16.5046518 C14.3367966,16.5046518 15.1108838,16.2497355 15.7517331,15.813602 L14.6544509,14.7161265 Z M9.50168917,12.5031705 C9.50168917,13.3394057 9.75820368,14.1157288 10.1968395,14.7577465 L11.2897494,13.6664547 C11.1053413,13.3180255 11.000911,12.9207527 11.000911,12.499089 C11.000911,12.0822259 11.102977,11.6892017 11.283482,11.3436431 L10.192739,10.2546079 C9.75660546,10.8954572 9.50168917,11.6695444 9.50168917,12.5031705 Z M16.8176918,10.2606292 L15.722723,11.3556006 C15.8993603,11.6982572 15.999089,12.0870267 15.999089,12.499089 C15.999089,12.915952 15.897023,13.3089763 15.716518,13.6545349 L16.813602,14.7517331 C17.2497355,14.1108838 17.5046518,13.3367966 17.5046518,12.5031705 C17.5046518,11.6721536 17.2513288,10.9003034 16.8176918,10.2606292 Z M13.5,11.5 C12.9482184,11.5 12.500911,11.9473074 12.500911,12.499089 C12.500911,13.0508706 12.9482184,13.498178 13.5,13.498178 C14.0517816,13.498178 14.499089,13.0508706 14.499089,12.499089 C14.499089,11.9473074 14.0517816,11.5 13.5,11.5 Z M13.5031705,8.50168917 C12.6691096,8.50168917 11.8946496,8.75687149 11.2536051,9.19342168 L12.3435593,10.2830909 C12.6893583,10.1022619 13.0827369,10 13.5,10 C13.9212637,10 14.3181827,10.1042323 14.6663738,10.2883137 L15.7577465,9.19683948 C15.1157288,8.75820368 14.3394057,8.50168917 13.5031705,8.50168917 Z" id="🎨-Color"> </path> </g> </g> </svg>
+                    </div>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ data.Vehicles[selectedData].Tun.Suspension }}</p>
+                        <svg fill="#2f3133" height="800px" width="800px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 510.467 510.467" xml:space="preserve"> <g> <g> <g> <path d="M297.155,254.456c-11.392,0-22.101,4.437-30.165,12.501c-8.064,8.064-12.501,18.773-12.501,30.165 c0,11.392,4.437,22.101,12.501,30.165c16.128,16.128,44.203,16.128,60.331,0c8.064-8.064,12.501-18.773,12.501-30.165 c0-11.392-4.437-22.101-12.501-30.165C319.256,258.893,308.547,254.456,297.155,254.456z"/> <path d="M448.02,146.285c-27.776-27.755-62.421-47.04-100.181-56.213c1.365-6.741-0.192-13.973-5.44-19.221L306.708,35.16 c-46.848-46.869-123.072-46.891-169.963,0L35.199,136.707c-46.848,46.848-46.848,123.115,0,169.984l35.691,35.691 c4.16,4.16,9.621,6.251,15.083,6.251c1.408,0,2.752-0.533,4.139-0.811c9.173,37.739,28.459,72.405,56.192,100.139 c40.299,40.299,93.867,62.507,150.848,62.507s110.571-22.208,150.869-62.507C531.199,364.781,531.199,229.464,448.02,146.285z M90.58,292.525l-4.608,4.608l-20.608-20.608c-30.229-30.229-30.229-79.424,0-109.653L166.911,65.325 c15.125-15.104,34.965-22.656,54.805-22.656c19.861,0,39.701,7.552,54.827,22.656l20.608,20.608l-4.608,4.608L90.58,292.525z M221.737,402.712c-8.341,8.341-21.845,8.341-30.187,0c-8.32-8.32-8.32-21.824,0-30.165c8.341-8.32,21.845-8.32,30.187,0 C230.057,380.888,230.057,394.392,221.737,402.712z M297.151,382.467c-22.784,0-44.224-8.896-60.331-25.003 c-16.128-16.128-25.003-37.547-25.003-60.331c0-22.805,8.875-44.224,25.003-60.352c16.107-16.107,37.547-24.981,60.331-24.981 c22.805,0,44.224,8.875,60.331,24.981c16.128,16.128,25.003,37.547,25.003,60.352c0,22.784-8.875,44.203-25.003,60.331 C341.375,373.571,319.956,382.467,297.151,382.467z M402.751,402.712c-8.341,8.341-21.845,8.341-30.165,0 c-8.341-8.32-8.341-21.824,0-30.165c8.32-8.32,21.824-8.32,30.165,0C411.092,380.888,411.092,394.392,402.751,402.712z M402.751,221.699c-8.341,8.341-21.845,8.341-30.165,0c-8.341-8.341-8.341-21.845,0-30.165c8.32-8.341,21.824-8.341,30.165,0 C411.092,199.853,411.092,213.357,402.751,221.699z"/> </g> </g> </g> </svg>
+                    </div>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ data.Vehicles[selectedData].Tun.Transmission }}</p>
+                        <svg fill="#2f3133" height="800px" width="800px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve"> <g> <g> <path d="M469.333,410.368V256V101.623C493.508,97.545,512,76.518,512,51.2C512,22.963,489.037,0,460.8,0 c-28.237,0-51.2,22.963-51.2,51.2c0,25.318,18.492,46.345,42.667,50.423v145.843H332.8V101.623 c24.175-4.079,42.667-25.105,42.667-50.423c0-28.237-22.963-51.2-51.2-51.2c-28.237,0-51.2,22.963-51.2,51.2 c0,25.318,18.492,46.345,42.667,50.423v145.843H196.267l0.009-145.843c24.175-4.079,42.658-25.105,42.658-50.423 c0-28.237-22.963-51.2-51.2-51.2s-51.2,22.963-51.2,51.2c0,25.318,18.492,46.353,42.675,50.432L179.2,247.467H59.725 l0.009-145.843C83.908,97.545,102.4,76.518,102.4,51.2C102.4,22.963,79.437,0,51.2,0C22.963,0,0,22.963,0,51.2 c0,25.318,18.492,46.345,42.667,50.423L42.658,256c0,4.71,3.823,8.533,8.533,8.533H179.2v145.835 c-24.175,4.079-42.667,25.105-42.667,50.432c0,28.228,22.963,51.2,51.2,51.2s51.2-22.972,51.2-51.2 c0-25.327-18.492-46.353-42.667-50.432V264.533h119.467v145.835c-24.175,4.079-42.667,25.105-42.667,50.432 c0,28.228,22.963,51.2,51.2,51.2c28.237,0,51.2-22.972,51.2-51.2c0-25.327-18.492-46.353-42.667-50.432V264.533h119.467v145.835 c-24.175,4.079-42.667,25.105-42.667,50.432c0,28.228,22.963,51.2,51.2,51.2c28.237,0,51.2-22.972,51.2-51.2 C512,435.473,493.508,414.447,469.333,410.368z"/> </g> </g> </svg>
+                    </div>
+                </div>
+            </div>
+			<div v-if="selectedType != 0">
+				<input v-model="Surcharge" placeholder="Укажите цену доплаты" type="number" class="tradeprops_left_input">
+				<div class="tradeprops_left_tradebtn">
+					<div @click="PlayerReady(!isReady)" class="tradeprops_left_tradebtn_btn">
+						<svg v-if="isReady == true" class="phone_svg_succes" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M7.629,14.566c0.125,0.125,0.291,0.188,0.456,0.188c0.164,0,0.329-0.062,0.456-0.188l8.219-8.221c0.252-0.252,0.252-0.659,0-0.911c-0.252-0.252-0.659-0.252-0.911,0l-7.764,7.763L4.152,9.267c-0.252-0.251-0.66-0.251-0.911,0c-0.252,0.252-0.252,0.66,0,0.911L7.629,14.566z" fill="#fff"/> </svg>
+					</div>
+					<a>Подтвердите ваши действия</a>
+				</div>
+				<div v-if="!isReady" @click="Cancel()" class="tradeprops_left_btngo hovered">Отмена</div>
+				<div v-if="isReady && !trade.Ready" class="tradeprops_left_btngo">Дождитесь второго игрока</div>
+				<div v-if="isReady && trade.Ready && !isOwner" class="tradeprops_left_btngo">Дождитесь конца обмена</div>
+				<div v-if="isReady && trade.Ready && isOwner" @click="Succes()" class="tradeprops_left_btngo hovered">Соврешить обмен!</div>
+			</div>
+        </div>
+		<div class="tradeprops_right">
+			<div class="tradeprops_header">{{ trade.PlayerName }}</div>
+			<div v-if="trade.Type == 0">
+				<div class="tradeprops_left_picture"></div>
+				<div class="tradeprops_right_textinfo">Ожидание игрока</div>
+				<svg class="tradeprops_load" style="bottom: 14vw" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="margin:auto;display:block;" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid"> <circle cx="86" cy="50" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.875s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.875s"></animate> </circle><circle cx="75.45584412271572" cy="75.45584412271572" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.75s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.75s"></animate> </circle><circle cx="50" cy="86" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.625s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.625s"></animate> </circle><circle cx="24.54415587728429" cy="75.45584412271572" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.5s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.5s"></animate> </circle><circle cx="14" cy="50.00000000000001" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.375s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.375s"></animate> </circle><circle cx="24.544155877284282" cy="24.54415587728429" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.25s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.25s"></animate> </circle><circle cx="49.99999999999999" cy="14" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="-0.125s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="-0.125s"></animate> </circle><circle cx="75.4558441227157" cy="24.544155877284282" fill="#fff" r="10"> <animate attributeName="r" values="6;6;10;6;6" times="0;0.1;0.2;0.3;1" dur="1s" repeatCount="indefinite" begin="0s"></animate> <animate attributeName="fill" values="#fff;#fff;#fff;#fff;#fff" repeatCount="indefinite" times="0;0.1;0.2;0.3;1" dur="1s" begin="0s"></animate> </circle> </svg>
+			</div>
+			<div v-if="trade.Type == 3">
+				<div style="height: 12vw;" class="tradeprops_left_picture">
+					<a>Фасад:</a>
+					<img :src="getPicture('business', trade.Data)" class="tradeprops_img">
+                </div>
+				<div class="tradeprops_leftinfo">
+					<a>Недвижимость:</a>
+					<p>{{ trade.Data.Name }} #{{ trade.Data.Id }}</p>
+				</div>
+				<div class="tradeprops_leftinfo right">
+					<a>Гос.цена:</a>
+					<p>${{ trade.Data.Price | formatThousands }}</p>
+				</div>
+			</div>
+			<div v-if="trade.Type == 2">
+				<div style="height: 12vw;" class="tradeprops_left_picture">
+					<a>Фасад:</a>
+					<img :src="getPicture('houseExterior', trade.Data)" class="tradeprops_img">
+                </div>
+				<div class="tradeprops_pichousetype">
+					<a>Интерьер:</a>
+					<img :src="getPicture('houseInterior', trade.Data)" class="tradeprops_img">
+				</div>
+				<div class="tradeprops_leftinfo">
+					<a>Недвижимость:</a>
+					<p>{{ trade.Data.Name }} #{{ trade.Data.Id }}</p>
+				</div>
+				<div class="tradeprops_leftinfo right">
+					<a>Гос.цена:</a>
+					<p>${{ trade.Data.Price | formatThousands }}</p>
+				</div>
+				<div class="tradeprops_infosmall">
+					<a>Гаражных мест: <b>{{ trade.Data.Garage }}</b></a>
+				</div>
+				<div class="tradeprops_infosmall right">
+					<a>Тип: <b>{{ trade.Data.Type }}</b></a>
+				</div>
+			</div>
+            <div v-if="trade.Type == 1">
+                <div class="tradeprops_left_picture">
+					<div class="tradeprops_left_probeg">
+						<svg fill="#2f3133" width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+						  <rect width="16" height="16" id="icon-bound" fill="none" />
+						  <path d="M16,16L13,0H9v1H7V0H3L0,16h7v-4h2v4H16z M7,3h2v2H7V3z M7,10V7h2v3H7z" />
+						</svg>
+						{{ trade.Data.Mile }} км
+					</div>
+
+					<img class="tradeprops__vehicle-picture" :src="getPicture('vehicle', trade.Data)" alt="">
+                </div>
+                <h1>{{ trade.Data.Name }}</h1>
+                <div class="tradeprops_left_properties">
+                    <a>Рег. номер: <b>{{ trade.Data.Number }}</b></a>
+                </div>
+                <div class="tradeprops_left_tabs">
+                    <header>Технический тюнинг</header>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ trade.Data.Tun.Engine }}</p>
+                        <svg fill="#2f3133" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve"> <g> <g> <path d="M490.667,170.667h-33.685c-9.451,0-17.771,6.229-20.459,15.275L415.787,256h-2.304l-9.216-27.989 c-2.901-8.768-11.051-14.677-20.267-14.677h-42.667V192c0-11.776-9.536-21.333-21.333-21.333h-42.667v-21.333h21.333 c11.797,0,21.333-9.557,21.333-21.333V64c0-11.776-9.536-21.333-21.333-21.333H128c-11.797,0-21.333,9.557-21.333,21.333v64 c0,11.776,9.536,21.333,21.333,21.333h21.333v21.333h-64C73.536,170.667,64,180.224,64,192v85.333H42.667V256 c0-11.776-9.536-21.333-21.333-21.333C9.536,234.667,0,244.224,0,256v85.333c0,11.776,9.536,21.333,21.333,21.333 c11.797,0,21.333-9.557,21.333-21.333V320H64v42.667c0,3.157,0.704,6.272,2.069,9.131l30.315,64 c3.52,7.445,11.008,12.203,19.264,12.203h257.131c7.531,0,14.507-3.989,18.347-10.453l19.093-32.213h6.997l19.904,50.496 c3.243,8.149,11.115,13.504,19.861,13.504h33.685c11.797,0,21.333-9.557,21.333-21.333V192 C512,180.224,502.464,170.667,490.667,170.667z"/> </g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g> </svg>
+                    </div>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ trade.Data.Tun.Turbo }}</p>
+                        <svg width="800px" height="800px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"> <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->  <g id="🔍-Product-Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="ic_fluent_fast_acceleration_24_filled" fill="#2f3133" fill-rule="nonzero"> <path d="M13.5,4 C18.1944204,4 22,7.80557963 22,12.5 C22,17.1944204 18.1944204,21 13.5,21 C11.7093093,21 10.0479491,20.44627 8.67780699,19.5006976 L1.75160796,19.5 C1.3373944,19.5 1.00160796,19.1642136 1.00160796,18.75 C1.00160796,18.3703042 1.28376184,18.056509 1.6498374,18.0068466 L1.75160796,18 L7.01990787,18.0010304 C6.62851175,17.5404282 6.28534977,17.037562 5.99822893,16.5002389 L3.74707239,16.5 C3.33285883,16.5 2.99707239,16.1642136 2.99707239,15.75 C2.99707239,15.3703042 3.27922627,15.056509 3.64530184,15.0068466 L3.74707239,15 L5.37393288,15.0010888 C5.13084253,14.210349 5,13.3704544 5,12.5 C5,10.402483 5.75974498,8.48241393 7.01905844,6.99996934 L2.75,7 C2.33578644,7 2,6.66421356 2,6.25 C2,5.87030423 2.28215388,5.55650904 2.64822944,5.50684662 L2.75,5.5 L8.67681753,5.49998537 C10.0471492,4.55399661 11.7088782,4 13.5,4 Z M14.6544509,14.7161265 C14.3091329,14.8963078 13.916463,14.998178 13.5,14.998178 C13.0879377,14.998178 12.6991682,14.8984493 12.3565116,14.721812 L11.2606292,15.8176918 C11.9003034,16.2513288 12.6721536,16.5046518 13.5031705,16.5046518 C14.3367966,16.5046518 15.1108838,16.2497355 15.7517331,15.813602 L14.6544509,14.7161265 Z M9.50168917,12.5031705 C9.50168917,13.3394057 9.75820368,14.1157288 10.1968395,14.7577465 L11.2897494,13.6664547 C11.1053413,13.3180255 11.000911,12.9207527 11.000911,12.499089 C11.000911,12.0822259 11.102977,11.6892017 11.283482,11.3436431 L10.192739,10.2546079 C9.75660546,10.8954572 9.50168917,11.6695444 9.50168917,12.5031705 Z M16.8176918,10.2606292 L15.722723,11.3556006 C15.8993603,11.6982572 15.999089,12.0870267 15.999089,12.499089 C15.999089,12.915952 15.897023,13.3089763 15.716518,13.6545349 L16.813602,14.7517331 C17.2497355,14.1108838 17.5046518,13.3367966 17.5046518,12.5031705 C17.5046518,11.6721536 17.2513288,10.9003034 16.8176918,10.2606292 Z M13.5,11.5 C12.9482184,11.5 12.500911,11.9473074 12.500911,12.499089 C12.500911,13.0508706 12.9482184,13.498178 13.5,13.498178 C14.0517816,13.498178 14.499089,13.0508706 14.499089,12.499089 C14.499089,11.9473074 14.0517816,11.5 13.5,11.5 Z M13.5031705,8.50168917 C12.6691096,8.50168917 11.8946496,8.75687149 11.2536051,9.19342168 L12.3435593,10.2830909 C12.6893583,10.1022619 13.0827369,10 13.5,10 C13.9212637,10 14.3181827,10.1042323 14.6663738,10.2883137 L15.7577465,9.19683948 C15.1157288,8.75820368 14.3394057,8.50168917 13.5031705,8.50168917 Z" id="🎨-Color"> </path> </g> </g> </svg>
+                    </div>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ trade.Data.Tun.Suspension }}</p>
+                        <svg fill="#2f3133" height="800px" width="800px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 510.467 510.467" xml:space="preserve"> <g> <g> <g> <path d="M297.155,254.456c-11.392,0-22.101,4.437-30.165,12.501c-8.064,8.064-12.501,18.773-12.501,30.165 c0,11.392,4.437,22.101,12.501,30.165c16.128,16.128,44.203,16.128,60.331,0c8.064-8.064,12.501-18.773,12.501-30.165 c0-11.392-4.437-22.101-12.501-30.165C319.256,258.893,308.547,254.456,297.155,254.456z"/> <path d="M448.02,146.285c-27.776-27.755-62.421-47.04-100.181-56.213c1.365-6.741-0.192-13.973-5.44-19.221L306.708,35.16 c-46.848-46.869-123.072-46.891-169.963,0L35.199,136.707c-46.848,46.848-46.848,123.115,0,169.984l35.691,35.691 c4.16,4.16,9.621,6.251,15.083,6.251c1.408,0,2.752-0.533,4.139-0.811c9.173,37.739,28.459,72.405,56.192,100.139 c40.299,40.299,93.867,62.507,150.848,62.507s110.571-22.208,150.869-62.507C531.199,364.781,531.199,229.464,448.02,146.285z M90.58,292.525l-4.608,4.608l-20.608-20.608c-30.229-30.229-30.229-79.424,0-109.653L166.911,65.325 c15.125-15.104,34.965-22.656,54.805-22.656c19.861,0,39.701,7.552,54.827,22.656l20.608,20.608l-4.608,4.608L90.58,292.525z M221.737,402.712c-8.341,8.341-21.845,8.341-30.187,0c-8.32-8.32-8.32-21.824,0-30.165c8.341-8.32,21.845-8.32,30.187,0 C230.057,380.888,230.057,394.392,221.737,402.712z M297.151,382.467c-22.784,0-44.224-8.896-60.331-25.003 c-16.128-16.128-25.003-37.547-25.003-60.331c0-22.805,8.875-44.224,25.003-60.352c16.107-16.107,37.547-24.981,60.331-24.981 c22.805,0,44.224,8.875,60.331,24.981c16.128,16.128,25.003,37.547,25.003,60.352c0,22.784-8.875,44.203-25.003,60.331 C341.375,373.571,319.956,382.467,297.151,382.467z M402.751,402.712c-8.341,8.341-21.845,8.341-30.165,0 c-8.341-8.32-8.341-21.824,0-30.165c8.32-8.32,21.824-8.32,30.165,0C411.092,380.888,411.092,394.392,402.751,402.712z M402.751,221.699c-8.341,8.341-21.845,8.341-30.165,0c-8.341-8.341-8.341-21.845,0-30.165c8.32-8.341,21.824-8.341,30.165,0 C411.092,199.853,411.092,213.357,402.751,221.699z"/> </g> </g> </g> </svg>
+                    </div>
+                    <div class="tradeprops_left_tab">
+                        <p>{{ trade.Data.Tun.Transmission }}</p>
+                        <svg fill="#2f3133" height="800px" width="800px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve"> <g> <g> <path d="M469.333,410.368V256V101.623C493.508,97.545,512,76.518,512,51.2C512,22.963,489.037,0,460.8,0 c-28.237,0-51.2,22.963-51.2,51.2c0,25.318,18.492,46.345,42.667,50.423v145.843H332.8V101.623 c24.175-4.079,42.667-25.105,42.667-50.423c0-28.237-22.963-51.2-51.2-51.2c-28.237,0-51.2,22.963-51.2,51.2 c0,25.318,18.492,46.345,42.667,50.423v145.843H196.267l0.009-145.843c24.175-4.079,42.658-25.105,42.658-50.423 c0-28.237-22.963-51.2-51.2-51.2s-51.2,22.963-51.2,51.2c0,25.318,18.492,46.353,42.675,50.432L179.2,247.467H59.725 l0.009-145.843C83.908,97.545,102.4,76.518,102.4,51.2C102.4,22.963,79.437,0,51.2,0C22.963,0,0,22.963,0,51.2 c0,25.318,18.492,46.345,42.667,50.423L42.658,256c0,4.71,3.823,8.533,8.533,8.533H179.2v145.835 c-24.175,4.079-42.667,25.105-42.667,50.432c0,28.228,22.963,51.2,51.2,51.2s51.2-22.972,51.2-51.2 c0-25.327-18.492-46.353-42.667-50.432V264.533h119.467v145.835c-24.175,4.079-42.667,25.105-42.667,50.432 c0,28.228,22.963,51.2,51.2,51.2c28.237,0,51.2-22.972,51.2-51.2c0-25.327-18.492-46.353-42.667-50.432V264.533h119.467v145.835 c-24.175,4.079-42.667,25.105-42.667,50.432c0,28.228,22.963,51.2,51.2,51.2c28.237,0,51.2-22.972,51.2-51.2 C512,435.473,493.508,414.447,469.333,410.368z"/> </g> </g> </svg>
+                    </div>
+                </div>
+            </div>
+			<div v-if="trade.Type != 0" class="tradeprops_data_trade_doplata">Доплата: </div>
+			<input style="bottom: 4vw" v-if="trade.Type != 0" :value="trade.Surcharge" readonly type="number" class="tradeprops_left_input">
+			<div v-if="trade.Type != 0 && !trade.Ready" class="tradeprops_left_btngo">Второй игрок выбирает имущество</div>
+			<div v-if="trade.Type != 0 && trade.Ready" class="tradeprops_left_btngo">Готов!</div>
+		</div>
+    </div>
+
+	
+    <script src="./js/library/vue.js"></script>
+	<script>Vue.filter('formatThousands', (x) => { return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") })</script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

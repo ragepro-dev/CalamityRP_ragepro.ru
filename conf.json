@@ -1,0 +1,17 @@
+{
+	"maxplayers": 1000,
+	"name": "💕Calamity RP | 50.000.000 $ | 50.000 C-Coins [BONUS] [1.1]",
+	"bind": "194.87.201.250",
+	"gamemode": "RolePlay",
+	"language" : "ru",
+	"url​": "https://ru1calamity.fun",
+	"stream-distance": 500.0,
+	"announce": false,
+	"csharp": "enabled",
+	"port": 22005,
+	"allow-cef-debugging": true,
+	"voice-chat-sample-rate": 24000,
+	"voice-chat": true,
+    "fqdn": "gta5calamity.fun",
+	"disallow-multiple-connections-per-ip": false
+}

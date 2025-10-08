@@ -1,0 +1,42 @@
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/fonts/stylesheet.css">
+
+    <title>Miro Coins</title>
+
+    <script type="text/javascript" id="www-widgetapi-script" src="https://www.youtube.com/s/player/74204f6c/www-widgetapi.vflset/www-widgetapi.js" async=""></script>
+</head>
+
+<style>
+    [v-cloak] {
+        display: none;
+    }
+    </style>
+
+<body>
+    <div class="bonusra" id="app" v-cloak v-if="Opened">
+        <div class="bonus_top">
+            <span>25000</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 20C15.5228 20 20 15.5228 20 10C20 4.47715 15.5228 0 10 0C4.47715 0 0 4.47715 0 10C0 15.5228 4.47715 20 10 20Z" fill="#00BBFF"/>
+                <path d="M10.912 16.288C7.288 16.288 4.576 13.84 4.576 10.192C4.576 6.568 7.288 4.12 10.912 4.12C13.408 4.12 14.968 5.224 15.664 6.256L13.264 8.488C12.808 7.816 12.064 7.384 11.08 7.384C9.544 7.384 8.368 8.44 8.368 10.192C8.368 11.944 9.544 13.024 11.08 13.024C12.064 13.024 12.808 12.544 13.264 11.896L15.664 14.152C14.968 15.16 13.408 16.288 10.912 16.288Z" fill="white"/>
+                </svg>                
+            <span>БЕСПЛАТНО</span>
+        </div>
+        <div class="bonus_bottom">
+            <span>До получения осталось отыграть:</span>
+            <a v-if="received === 0">{{time}}</a>
+            <a v-if="received === 1">завершинно!</a>
+        </div>
+    </div>
+
+    <script async="" src="https://www.youtube.com/iframe_api"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+    <script src="./assets/js/coins.js"></script>
+</body>
+</html>

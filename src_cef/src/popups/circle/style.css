@@ -1,0 +1,30 @@
+.circle_center{
+    background: #232323;
+    border-radius: 50%;
+
+    width: 9.699321047526674vh;
+    height: 9.699321047526674vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    margin-top: -3vh; margin-left: 17vh;
+
+    font-family: 'Proxima Nova Th', serif;
+}
+.circle_center span{
+    font-size: 5.699321047526674vh;
+    font-weight: 700;
+
+    transform:rotate(90deg);
+
+    color: white;
+
+    font-style: italic;
+}
+.circle__closee{
+    width: 9.699321047526674vh;
+    height: 9.699321047526674vh;
+}

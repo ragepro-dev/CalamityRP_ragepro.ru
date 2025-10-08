@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <title>Авторынок</title>
+</head>
+<body>
+    <div id="carmarket" v-if="Opened">
+     <div class="header">
+             <svg @click="close()" width="14" height="14" viewBox="0 0 14 14">
+                 <path fill-rule="evenodd" clip-rule="evenodd" d="M8.41425 7.00025L13.7072 1.70725C14.0982 1.31625 14.0982 0.68425 13.7072 0.29325C13.3162 -0.09775 12.6842 -0.09775 12.2933 0.29325L7.00025 5.58625L1.70725 0.29325C1.31625 -0.09775 0.68425 -0.09775 0.29325 0.29325C-0.09775 0.68425 -0.09775 1.31625 0.29325 1.70725L5.58625 7.00025L0.29325 12.2933C-0.09775 12.6842 -0.09775 13.3162 0.29325 13.7072C0.48825 13.9022 0.74425 14.0002 1.00025 14.0002C1.25625 14.0002 1.51225 13.9022 1.70725 13.7072L7.00025 8.41425L12.2933 13.7072C12.4882 13.9022 12.7443 14.0002 13.0002 14.0002C13.2562 14.0002 13.5122 13.9022 13.7072 13.7072C14.0982 13.3162 14.0982 12.6842 13.7072 12.2933L8.41425 7.00025Z" fill="#4D5E77"/>
+             </svg>
+     </div>
+        <div class="carmarket">
+            <h1>Авторынок | Информация о автомобиле</h1>
+	     <div class="carmarket_inform">
+                <div class="carmarket_inform_text-carname">
+                    <span style="color: #FFF;">   {{carmarketmodel}}</span>
+                </div>
+                <div class="carmarket_inform_text-seller">
+                    <span>Продавец:</span><span style="color: #FFF;">   {{carmarketseller}}</span>
+                </div>
+                <div class="carmarket_inform_text-price">
+                    <span>Цена:</span><span style="color: #FFF;">   {{carmarketprice}}$</span>
+                </div>
+		<div class="carmarket_vehicle-image">
+		   <img src="http://cl31588.tw1.ru/cloud/inventoryItems/vehicle/db11.png">
+            	</div>
+		<div class="carmarket_inform_text-spec">
+                    <span style="color: #FFF;">Характеристики:</span>
+                </div>
+		<div class="carmarket_inform_text-spec1">
+                    <span>Гос.цена:</span><span style="color: #FFF;">   {{carmarketspec1}}$</span>
+                </div>
+		<div class="carmarket_inform_text-spec2">
+                    <span>Скорость:</span><span style="color: #FFF;">   {{carmarketspec2}} км/ч</span>
+                </div>
+		<div class="carmarket_inform_text-spec3">
+                    <span>Кол-во мест:</span><span style="color: #FFF;">   {{carmarketspec3}}</span>
+                </div>
+		<div class="carmarket_inform_text-spec4">
+                    <span>Разгон:</span><span style="color: #FFF;">   {{carmarketspec4}}</span>
+                </div>
+		<div class="carmarket_inform_text-button1">
+		   <button @click="buyCar()" class="yk-btn s-10 p-5-15 w-100">Купить</button>
+            	</div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+    <script src="./js/carmarket.js"></script>
+</body>
+</html>

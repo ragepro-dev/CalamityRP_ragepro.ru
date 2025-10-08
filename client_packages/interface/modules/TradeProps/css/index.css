@@ -1,0 +1,433 @@
+body {
+    user-select: none;
+    overflow: hidden;
+    background: none;
+    font-family: Montserrat;
+}
+* {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --color: #00BBFF;
+}
+
+.phone_svg_succes {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+.tradeprops {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50vw;
+    height: 40vw;
+}
+
+.tradeprops_right {
+	position: absolute;
+    background: #181a1d;
+    width: 49%;
+    right: 0;
+    top: 0;
+    overflow: hidden;
+    height: 100%;
+}
+
+.tradeprops_data_trade_doplata {
+    position: absolute;
+    left: 1vw;
+    bottom: 6.5vw;
+    color: white;
+    font-size: .7vw;
+}
+
+.tradeprops_left {
+    position: absolute;
+    background: #181a1d;
+    width: 49%;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    height: 100%;
+}
+
+.tradeprops_left_header {
+    position: absolute;
+    top: 0;
+    line-height: 3vw;
+    left: 0;
+    width: 100%;
+    height: 3vw;
+    font-size: .9vw;
+    font-weight: 400;
+    padding-left: 1vw;
+    color: #919496;
+    background: #25282b;
+}
+
+.tradeprops_left_header_list {
+    position: absolute;
+    top: 3vw;
+    line-height: 3vw;
+    left: 0;
+    width: 100%;
+    height: 3vw;
+    font-size: .9vw;
+    z-index: 10;
+    font-weight: 400;
+    color: #919496;
+}
+
+.tradeprops_left_header_list_item:hover {
+    background: #25292d;
+}
+
+.tradeprops_left_header_list_item {
+    background: #1b1e21;
+    padding-left: 1vw;
+}
+
+.tradeprops_left_picture {
+    position: absolute;
+    top: 3vw;
+	overflow: hidden;
+    left: 0;
+    width: 100%;
+    background: #1b1e20;
+    height: 14vw;
+}
+
+.tradeprops_right h1,
+.tradeprops_left h1 {
+    position: absolute;
+    top: 17.5vw;
+    left: 1vw;
+    font-size: 1.5vw;
+    font-weight: 500;
+    color: #fff;
+}
+
+.tradeprops_left_properties {
+    position: absolute;
+    left: 0vw;
+    width: 100%;
+    top: 20.5vw;
+    display: flex;
+    font-size: .7vw;
+}
+
+.tradeprops_left_properties a {
+    position: relative;
+    color: #ffffff70;
+    margin-left: 2vw;
+    left: -.9vw;
+    /*ПЛАК-ПЛАК*/
+}
+
+.tradeprops_left_properties b {
+    color: #fff;
+    font-weight: 400;
+}
+
+.tradeprops_left_tabs {
+    position: absolute;
+    width: 100%;
+    top: 24.2vw;
+    left: 0;
+    height: 3vw;
+    display: flex;
+}
+
+.tradeprops_left_tab {
+    position: relative;
+    width: 5vw;
+    height: 100%;
+    display: flex;
+    margin-left: 1vw;
+}
+
+.tradeprops_left_tab p {
+    font-size: 1.2vw;
+    margin-left: 3.5vw;
+    color: #fff;
+    position: absolute;
+    top: 10%;
+    margin-top: 1.25vw;
+    font-weight: 500;
+    transform: translate(0, -50%);
+}
+.tradeprops_left_probeg {
+	position: absolute;
+	width: auto;
+	bottom: 0;
+	right: 0;
+	padding-left: 1.5vw;
+	padding-right: 1vw;
+	padding-bottom: .3vw;
+	padding-top: .3vw;
+	white-space: nowrap;
+	background: #131517;
+	color: #fff;
+	font-size: .6vw;
+}
+.tradeprops_left_probeg svg {
+	width: .6vw;
+	position: absolute;
+	top: 50%;
+	left: .5vw;
+	transform: translate(0,-50%);
+}
+.tradeprops_left_tab svg {
+    width: 2.5vw;
+    top: 0;
+    left: 0;
+    position: absolute;
+    height: 3vw;
+}
+
+.tradeprops_left_tabs header {
+    position: absolute;
+    top: -2vw;
+    left: 1vw;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.2vw;
+}
+
+.tradeprops_left_btngo.hovered:hover {
+    background: var(--color);
+}
+
+.tradeprops_left_input::placeholder {
+    color: #707273
+}
+
+input {
+    font-family: Montserrat;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    display: none;
+}
+
+.tradeprops_left_tradebtn {
+    position: absolute;
+    bottom: 4vw;
+    left: 1vw;
+    height: 1vw;
+    display: flex;
+}
+
+.tradeprops_left_tradebtn_btn.active {
+    background: #f70643;
+}
+
+.tradeprops_left_tradebtn_btn {
+    position: absolute;
+    width: 1vw;
+    height: 1vw;
+    background: #ffffff20;
+}
+
+.tradeprops_left_tradebtn a {
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+    opacity: .3;
+    font-size: .6vw;
+    width: 10vw;
+    left: 1.5vw;
+    color: #fff;
+}
+
+.tradeprops_left_input {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0);
+    width: 89%;
+    bottom: 6vw;
+    height: 2vw;
+    border: none;
+    color: #fff;
+    padding-left: .7vw;
+    font-size: .8vw;
+    outline: none;
+    background: #131517;
+}
+
+.tradeprops_left_btngo {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: background .1s;
+    width: 100%;
+    height: 3vw;
+    line-height: 3vw;
+    text-align: center;
+	font-size: .8vw;
+    color: #fff;
+    background: #46484a;
+}
+.tradeprops_header {
+	position: absolute;
+    top: 0;
+    line-height: 3vw;
+    left: 0;
+    width: 100%;
+    height: 3vw;
+    font-size: 1vw;
+    padding-left: 1vw;
+    color: #fff;
+	font-weight: 500;
+}
+.tradeprops_right_textinfo {
+	position: absolute;
+	top: 18vw;
+	text-align: center;
+	width: 100%;
+	font-size: 1vw;
+	color: #fff;
+	font-weight: 500;
+}
+.tradeprops_load {
+    position: absolute;
+    bottom: 8vw;
+    width: 5vw;
+    height: 5vw;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+.tradeprops_left_textinfo {
+	position: absolute;
+	top: 20vw;
+	left: 50%;
+	transform: translate(-50%,0);
+	color: #ffffff50;
+	font-size: .9vw;
+	text-align: center;
+	width: 15vw;
+}
+
+.tradeprops_left_picture a,
+.tradeprops_pichousetype a {
+	color: #fff;
+	position: absolute;
+	top: 1vw;
+	left: 1vw;
+	font-size: .9vw;
+	font-weight: 500;
+	z-index: 2;
+}
+
+.tradeprops_pichousetype {
+	position: absolute;
+	top: 15vw;
+	height: 10vw;
+	overflow: hidden;
+	width: 100%;
+	background: #1b1e20;
+}
+
+.tradeprops_img {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 25vw;
+}
+.tradeprops_leftinfo.right {
+	text-align: right;
+	right: 1vw;
+}
+.tradeprops_leftinfo {
+	position: absolute;
+	top: 26vw;
+	left: 1vw;
+	color: #fff;
+}
+.tradeprops_leftinfo a {
+	opacity: .4;
+	font-size: .6vw;
+}
+.tradeprops_leftinfo p {
+	font-size: 1.2vw;
+	font-weight: 600;
+	margin-top: 0.25vw;
+}
+
+.tradeprops_infosmall.right {
+	text-align: right;
+	right: 1vw;
+}
+.tradeprops_infosmall {
+	position: absolute;
+	top: 29.5vw;
+	left: 1vw;
+}
+.tradeprops_infosmall a {
+	color: #ffffff50;
+	font-size: .7vw;
+}
+.tradeprops_infosmall b {
+	color: #fff;
+	font-weight: 400;
+}
+
+.tradeprops__controls {
+    position: absolute;
+    width: calc(100% - 2vw);
+    top: 50%;
+    transform: translateY(-50%);
+
+    padding: 0 1vw;
+
+    display: flex;
+}
+
+.tradeprops__controls-button {
+    width: 1.5vw;
+    height: 1.5vw;
+
+    background: rgba(255, 255, 255, .05);
+    border-radius: 50%;
+
+    transition: background .2s;
+}
+
+.tradeprops__controls-button span {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tradeprops__controls-button svg {
+    width: 50%;
+    height: 50%;
+}
+
+.tradeprops__controls-button.right {
+    margin-left: auto;
+    transform: rotate(180deg);
+}
+
+.tradeprops__controls-button:hover {
+    background: var(--color);
+}
+
+.tradeprops__vehicle-picture {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    height: 10vw;
+}

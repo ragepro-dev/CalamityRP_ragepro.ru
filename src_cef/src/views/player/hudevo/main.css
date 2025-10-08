@@ -1,0 +1,1935 @@
+.hud_haxzer {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0vh;
+    top: 0vh;
+}
+
+.hud_haxzer .hud_left {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-content: flex-start;
+    flex-direction: column;
+}
+
+.hud_haxzer .hud_center {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 0vh;
+    height: 100%;
+    transform: translate(-50%, 0px);
+}
+
+.hud_haxzer .hud_right {
+}
+
+.hud_haxzer .hud_right .playerinfo {
+    position: absolute;
+    right: 1.852vh;
+    top: 1.944vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-content: flex-end;
+    align-items: flex-end;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    margin-top: 1.296vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .leftti {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    width: 15.242vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .logo {}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .dopinfo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: flex-end;
+    width: 15.242vh;
+    margin-top: 0.185vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .dopinfo .leftdi {
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .dopinfo .rightdi {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .logo svg {
+    margin-right: 0vh;
+    
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .dopinfo .leftdi .online {
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.40);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-right: 0.3vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .dopinfo .rightdi .nameserv {
+    width: 76px;
+    height: 24px;
+    border-radius: 25px;
+    background: #2323235e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFF;
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .rightti .dopinfo .rightdi .id {
+    width: 6vh;
+    color: #FFF;
+    text-align: center;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.40);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 0.3vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .stars {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .stars .star {}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .weapons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    margin-top: 0.833vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .nalmoney {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    align-content: center;
+    margin-top: 0.926vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .bankmoney {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 0.833vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .nalmoney p {
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.40);
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .nalmoney p.moneypush {
+    text-align: right;
+    font-family: SF Pro Display;
+    font-size: 0.741vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-right: 0.463vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .bankmoney p {
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0px 0px 0.37vh rgba(0, 0, 0, 0.40);
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .bankmoney p.moneypush {
+    text-align: right;
+    font-family: SF Pro Display;
+    font-size: 0.741vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-right: 0.463vh;
+}
+
+.hud_gps .money b {
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0px 0px 0.37vh rgba(0, 0, 0, 0.4);
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    display: flex;
+    flex-direction: row;
+}
+
+.hud_gps .money p {
+    margin-left: 0.5vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .weapons h1 {
+    color: #fff;
+    text-align: right;
+    text-shadow: 0px 0px 0.648vh rgba(255, 255, 255, 0.50);
+    font-family: Gilroy;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.011vh;
+    margin-top: 0vh;
+    margin-bottom: 1vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .weapons p {
+    display: flex;
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0px 0px 0.648vh rgba(255, 255, 255, 0.5);
+    font-family: Gilroy;
+    font-size: 1.296vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.016vh;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+    border-radius: 0.278vh;
+    border: 0.1vh solid #00BBFF;
+    background: linear-gradient(128deg, #00BBFF -5.92%, #00BBFF 103.2%);
+    box-shadow: 0px 0px 0.556vh 0px #00BBFF;
+    padding: 0.37vh 0.833vh;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .weapons b {
+    color: rgba(255, 255, 255, 0.50);
+    font-family: Gilroy;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.014vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .stars .star svg {
+    width: 2.407vh;
+    height: 2.407vh;
+    margin-left: 0.2vh;
+    fill: #fff;
+    opacity: 0.25;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .stars .star.active svg {
+    opacity: 1;
+    fill: #00BBFF;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .nalmoney svg {
+    width: 2.222vh;
+    height: 2.222vh;
+    margin-left: 0.185vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .money .bankmoney svg {
+    margin-left: 0.463vh;
+    width: 1.296vh;
+    height: 1.296vh;
+    margin-right: 0.463vh;
+}
+
+.hud_haxzer .hud_right .speedometr {
+    position: absolute;
+    right: 4.907vh;
+    bottom: 4.722vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    width: 22.867vh;
+}
+
+.hud_haxzer .hud_right .speedometr .topspeed {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-end;
+    position: relative;
+    top: 0vh;
+    left: 0vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed {
+    width: 22.867vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock {}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock .text {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    left: 0.5vh;
+}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock .rpmbg {
+    width: 4.476vh;
+    height: 1.026vh;
+    position: relative;
+    margin-left: -0.3vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left {}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right {
+    position: relative;
+    left: -6vh;
+    top: -0.7vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock {
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock .text {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock .rpmbg {
+}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock .rpmbg svg {
+    width: 4.476vh;
+    height: 1.026vh;
+    opacity: 0.2;
+    fill: #fff;
+}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock .rpmbg.act1 svg {
+    filter: drop-shadow(0px 0px 0.926vh rgba(255, 53, 53, 0.55));
+    opacity: 1;
+    fill: #00BBFF;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock .rpmbg svg {
+    width: 2.8vh;
+    height: 3vh;
+    opacity: 0.2;
+    fill: #fff;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock {
+    margin-left: 0.26vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock:nth-child(2) {
+    margin-left: -1.737vh;
+    margin-top: -0.5vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock .rpmbg.act {}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock .rpmbg.act svg {
+    filter: drop-shadow(0px 0px 0.926vh rgba(255, 255, 255, 0.55));
+    opacity: 1;
+}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock .rpmbg.act {}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock .rpmbg.act svg {
+    filter: drop-shadow(0px 0px 0.926vh rgba(255, 255, 255, 0.55));
+    opacity: 1;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .bgspeedr svg {
+    width: 29.741vh;
+    height: 6.222vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .bgspeedr {}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr {
+    width: 18.519vh;
+    height: 5.185vh;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: relative;
+    margin-top: -5.185vh;
+    margin-left: 8vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedd {
+    width: 7.037vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin {
+    margin-top: 2vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-left: 1vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedd p {
+    color: rgba(255, 255, 255, 0.10);
+    font-family: SF Pro Display;
+    font-size: 3.704vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 95.5%; /* 38.2px */
+    margin-bottom: 0vh;
+    margin-top: 0vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedd b {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 3.704vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 95.5%;
+    margin-bottom: 0vh;
+    margin-top: 0vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedd span {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 95.5%;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 0.463vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel .fuelo {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 7.6vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel .fuelbar {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 0.556vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel .fuelbar .bgbar {
+    position: relative;
+    margin-left: -0.5vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel .fuelbar .bgbar svg {
+    width: 1.481vh;
+    height: 1.296vh;
+    fill: rgba(255, 255, 255, 0.10);
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel .fuelo p {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 95.5%; /* 11.46px */
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel .fuelbar .bgbar.act svg {
+    fill: #00BBFF;
+    filter: drop-shadow(0px 0px 0.926vh rgba(10, 75, 255, 0.55));
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedfuel .fuelo svg {
+    width: 1.111vh;
+    height: 1.111vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .engico {
+    margin-right: 1.019vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .doorico {
+    margin-right: 1.019vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .lightico {
+    margin-right: 1.019vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .remico {}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .engico svg {
+    width: 1.481vh;
+    height: 1.019vh;
+    fill: #FFF;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .doorico svg {
+    width: 1.389vh;
+    height: 1.296vh;
+    fill: #FFF;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .lightico svg {
+    width: 1.389vh;
+    height: 1.019vh;
+    fill: #FFF;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .remico svg {
+    width: 1.389vh;
+    height: 1.389vh;
+    fill: #FFF;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .doorico.act svg {
+    fill: #00BBFF;
+    filter: drop-shadow(0px 0px 0.543vh #0A4BFF);
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .engico.act svg {
+    fill: #00BBFF;
+    filter: drop-shadow(0px 0px 0.543vh #0A4BFF);
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .lightico.act svg {
+    fill: #00BBFF;
+    filter: drop-shadow(0px 0px 0.543vh #00BBFF);
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .right .infospeedr .speedin .speedico .remico.act svg {
+    fill: #00BBFF;
+    filter: drop-shadow(0px 0px 0.543vh #00BBFF);
+}
+
+.hud_haxzer .hud_right .speedometr .topspeed .rpmblock .text p {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 0.926vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 95.5%; /* 9.55px */
+    letter-spacing: 0.546vh;
+    margin-top: 0vh;
+    margin-bottom: 0.546vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock .text p {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 0.926vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 95.5%;
+    letter-spacing: 0.546vh;
+    margin-top: -0.654vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .speedometr .bottomspeed .left .rpmblock .text p:nth-child(2) {
+    margin-top: 1.5vh;
+    position: relative;
+    left: -1.5vh;
+}
+
+.hud_haxzer .hud_left .hits {
+    transform: translate(165vh, 0vh);
+    position: absolute;
+    left: 0vh;
+    top: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    margin-top: -1.481vh;
+}
+
+.hud_haxzer .hud_left .hits .hit {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 1.481vh;
+    
+}
+.hud_haxzer .hud_left .hits .hit1 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 1.481vh;
+    margin-left: 2vh;
+}
+.hud_haxzer .hud_left .hits .hit2 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 1.481vh;
+    margin-left: -2vh;
+}
+.hud_haxzer .hud_left .hits .hit3 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 1.481vh;
+}
+.hud_haxzer .hud_left .hits .hit4 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 1.481vh;
+}
+.hud_haxzer .hud_left .hits .hit5 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 1.481vh;
+}
+.hud_haxzer .hud_left .hits .info{
+position: absolute;    
+left: 2vh;
+color: #000; 
+}
+
+.hud_haxzer .hud_left .hits b {
+    display: flex;
+    width: 2.778vh;
+    height: 2.778vh;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.370vh;
+    border: 0.1vh solid rgba(255, 255, 255, 0.04);
+    background: #23232398;
+    box-shadow: 0px 0.370vh 0.370vh 0px rgba(0, 0, 0, 0.25);
+    color: #FFF;
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.389vh;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.hud_haxzer .hud_right .killlogs {
+    position: absolute;
+    right: 1.852vh;
+    bottom: 16.481vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    max-height: 7.504vh;
+    overflow: hidden;
+}
+
+.hud_haxzer .hud_right .killlogs .kills {
+    width: 27.778vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.204vh;
+}
+
+.hud_haxzer .hud_right .killlogs .kills .leftk {
+    width: 10.000vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    color: #E71D36;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.011vh;
+}
+
+.hud_haxzer .hud_right .killlogs .kills .centerk {
+    width: 4.630vh;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.hud_haxzer .hud_right .killlogs .kills .rightk {
+    width: 10.000vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.011vh;
+}
+
+.hud_haxzer .hud_right .killlogs .kills .centerk svg {
+    width: 4.63vh;
+}
+
+.hud_haxzer .hud_right .killlogs .kills:nth-child(2) {
+    opacity: 0.5;
+}
+
+.hud_haxzer .hud_right .killlogs .kills:nth-child(3) {
+    opacity: 0.2;
+}
+
+.hud_haxzer .hud_center .hud_capt {
+    width: 43.056vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 3.333vh;
+}
+
+.hud_haxzer .hud_center .hud_capt .catp_timer {}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    position: relative;
+    top: -1.3vh;
+}
+
+.hud_haxzer .hud_center .hud_capt .catp_timer b {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 2.222vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.111vh;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_center .hud_capt .catp_timer p {
+    color: #DFDFDF;
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    letter-spacing: 0.056vh;
+    text-transform: uppercase;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .centercapt {
+    height: 2.407vh;
+    width: 0.185vh;
+    background: #FDFFFC;
+    margin-top: 1.7vh;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .rightcapt {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 21.481vh;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_bar {
+    width: 21.481vh;
+    height: 0.185vh;
+    background: rgba(253, 255, 252, 0.20);
+    margin-top: 0.833vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info span {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.667vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.083vh;
+    width: 3vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info h1 {
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.667vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.017vh;
+    margin-bottom: 0vh;
+    margin-top: 0vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info .yellow {
+    color: #FFD749;
+    text-shadow: 0px 0px 1.852vh rgba(255, 215, 73, 0.50);
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info .green {
+    color: #6AFA50;
+    text-shadow: 0px 0px 1.852vh rgba(106, 250, 80, 0.50);
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info .violet {
+    color: #C548FF;
+    text-shadow: 0px 0px 1.852vh rgba(197, 72, 255, 0.50);
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info .red {
+    color: #E71D36;
+    text-shadow: 0px 0px 1.852vh rgba(231, 29, 54, 0.50);
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_info .blue {
+    color: #0091FF;
+    text-shadow: 0px 0px 1.852vh rgba(0, 145, 255, 0.50);
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .rightcapt .capt_bar {width: 21.481vh;height: 0.185vh;background: rgba(253, 255, 252, 0.20);margin-top: 0.833vh;display: flex;flex-direction: row;justify-content: flex-end;}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .rightcapt .capt_info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 21.481vh;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .rightcapt .capt_info span {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.667vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.083vh;
+    width: 3vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .rightcapt .capt_info h1 {
+    color: #6AFA50;
+    text-align: center;
+    text-shadow: 0px 0px 1.852vh rgba(106, 250, 80, 0.50);
+    font-family: SF Pro Display;
+    font-size: 1.667vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.017vh;
+    margin-bottom: 0vh;
+    margin-top: 0vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .leftcapt .capt_bar .bar_bg {
+    height: 0.185vh;
+    color: #E71D36;
+    text-shadow: 0px 0px 1.852vh rgba(231, 29, 54, 0.50);
+}
+
+.hud_haxzer .hud_center .hud_capt .capt_barinfo .rightcapt .capt_bar .bar_bg {
+    height: 0.185vh;
+    color: #6AFA50;
+    text-align: center;
+    text-shadow: 0px 0px 1.852vh rgba(106, 250, 80, 0.50);
+}
+
+.hud_haxzer .hud_center .hud_level {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 3.333vh;
+}
+
+.hud_haxzer .hud_center .hud_level h1 {
+    color: #00BBFF;
+    text-shadow: 0px 0px 1.111vh rgba(11, 255, 223, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.852vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 140%; /* 28px */
+    margin-top: 0vh;
+    margin-bottom: 2.085vh;
+}
+
+.hud_haxzer .hud_center .hud_level p {
+    color: #FFF;
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%; /* 19.6px */
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_center .hud_level .lvl_info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.hud_haxzer .hud_center .hud_level .lvl_info b {
+    width: 2.685vh;
+    height: 1.759vh;
+    display: flex;
+    align-items: center;
+    border-radius: 0.185vh;
+    background: #FFF;
+    justify-content: center;
+    color: #000;
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 140%; /* 16.8px */
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_center .hud_level .lvl_info .lvl_barbg {
+    width: 15.833vh;
+    height: 0.556vh;
+    border-radius: 0.1vh;
+    background: rgba(35, 38, 45, 0.30);
+    margin-left: 0.463vh;
+    margin-right: 0.463vh;
+}
+
+.hud_haxzer .hud_center .hud_level .lvl_info .lvl_barbg .lvl_bar {
+    width: 50%;
+    height: 0.556vh;
+    border-radius: 0.1vh;
+    background: #00BBFF;
+    box-shadow: 0px 0px 2.222vh 0px #00BBFF;
+}
+
+.hud_bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: absolute;
+    bottom: 3vh;
+    z-index: 999999999 !important;
+    left: 50%;
+    transform: translate(-50%, 0vh);
+}
+
+.hud_bottom .hud_use {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    margin-bottom: 3vh;
+    width: 30vh;
+}
+
+.hud_bottom .hud_use .usetitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+}
+
+.hud_bottom .hud_use p {
+    width: 2.778vh;
+    height: 2.778vh;
+    margin-bottom: 0vh;
+    text-align: center;
+    border-radius: 50%;
+    border: solid 0.2vh rgba(255, 255, 255, 0.15);
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.481vh;
+    line-height: 1.759vh;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    text-shadow: 0px 0px 0.648vh rgb(255 255 255 / 50%);
+    justify-content: center;
+    align-content: center;
+    margin-top: 0;
+}
+
+.hud_bottom .hud_use .usetext {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.481vh;
+    line-height: 1.759vh;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    text-shadow: 0px 0px 0.648vh rgb(255 255 255 / 50%);
+    justify-content: flex-start;
+    align-content: center;
+    margin-left: 1.5vh;
+    width: auto;
+}
+
+.hud_bottom .hud_use .usetitle .titleico {
+    animation: rotateE 1.5s infinite linear;
+    position: absolute;
+}
+
+.hud_bottom .hud_use .usetitle .titleico svg {
+    display: block;
+    width: 5.093vh;
+    height: 5.093vh;
+}
+
+.hud_bottom .hud_noti {
+    display: flex;
+    align-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 3.519vh;
+}
+
+.hud_bottom .hud_noti .noti_ico {}
+
+.hud_bottom .hud_noti h1 {
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.852vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.102vh;
+    text-transform: uppercase;
+    margin-bottom: 0.2vh;
+    margin-top: 0vh;
+}
+
+.hud_bottom .hud_noti .error {
+    color: #00BBFF;
+    text-shadow: 0px 0px 0.926vh #00BBFF;
+}
+
+.hud_bottom .hud_noti .success {
+    color: #00BBFF;
+    text-shadow: 0px 0px 0.926vh rgba(11, 255, 223, 0.50);
+}
+
+.hud_bottom .hud_noti .information {
+    color: #FFEC45;
+    text-shadow: 0px 0px 0.926vh rgba(255, 236, 69, 0.50);
+}
+
+
+.hud_bottom .hud_noti .noti_bargb {
+    width: 9.028vh;
+    height: 0.278vh;
+    border-radius: 0.278vh;
+    background: #ffffff25;
+}
+
+.hud_bottom .hud_noti span {
+    width: 16.852vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color: rgba(255, 255, 255, 1);
+    text-align: center;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.66px;
+    margin-top: 0.463vh;
+}
+
+.hud_bottom .hud_noti .noti_bargb .noti_bar {
+    height: 0.278vh;
+    border-radius: 0.278vh;
+    background: #ffffff;
+}
+
+.hud_bottom .hud_noti .noti_ico svg {
+    width: 4.722vh;
+    height: 4.722vh;
+}
+
+.hud_haxzer .hud_left .hud_gps {
+    margin-bottom: 2.037vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-left: 3vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .gps_info {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 1.4vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .gps_info h1 {
+    color: #FFF;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.030vh;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .gps_info p {
+    color: rgba(255, 255, 255, 0.50);
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.022vh;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_left .hud_gps .gps_info p svg {
+    width: 0.833vh;
+    height: 1.111vh;
+    margin-right: 0.833vh;
+}
+.hud_haxzer .hud_left .hud_gps .time{
+color: rgba(255, 255, 255, 0.884);
+font-weight: 400;
+font-family: SF Pro Display;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 1.1vh
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_data {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_time {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-right: 1.667vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_data .data_ico {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.778vh;
+    margin-right: 0.741vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_data .infodata {}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_time .time_ico {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.778vh;
+    margin-right: 0.741vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_time .infotime {}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_data .infodata b {
+    color: rgba(255, 255, 255, 0.50);
+    text-shadow: 0px 0.37vh 0.37vh rgba(0, 0, 0, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_data .infodata p {
+    color: #FFF;
+    text-shadow: 0px 0.37vh 0.37vh rgba(0, 0, 0, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_time .infotime b {
+    color: rgba(255, 255, 255, 0.50);
+    text-shadow: 0px 0.370vh 0.370vh rgba(0, 0, 0, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_time .infotime p {
+    color: #FFF;
+    text-shadow: 0px 0.370vh 0.370vh rgba(0, 0, 0, 0.25);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_time .time_ico svg {
+    width: 1.111vh;
+    height: 1.111vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info .info_data .data_ico svg {
+    width: 1.111vh;
+    height: 1.111vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 10vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-right: 2vh;
+    margin-top: 3.7vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro .microbg {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: -2vh;
+    margin-top: 3.7vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro .microbg svg {
+    width: 3.889vh;
+    height: 3.889vh;
+    opacity: 0.5;
+    margin-top: 3.7vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro .microbg .microico {
+    position: absolute;
+    width: 2vh;
+    height: 2vh;
+    margin-top: 7vh;
+    margin-left: 2vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro .microbg .microico svg {
+    width: 2vh;
+    height: 2vh;
+    opacity: 0.5;
+    fill: #fff;
+    margin-top: 3222222222222.7vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro .microbg.act svg {
+    opacity: 0.25;
+    margin-top: 3.7vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro .microbg.act .microico svg {
+    opacity: 1;
+    fill: #00BBFF;
+    margin-top: 3.7vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .hud_micro .micro .text {
+    color: #FFF;
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.144vh;
+    position: relative;
+    top: 1vh;
+    margin-top: 10vh;
+}
+
+.hud_haxzer .hud_left .hudevo__left_bottom {
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+    height: -moz-fit-content !important;
+    height: fit-content !important;
+}
+
+.hud_haxzer .hud_right .gift1 {
+    position: absolute;
+    right: 29.074vh;
+    top: 0vh;
+    width: 7.778vh;
+    height: 8.241vh;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.29) 0%, rgba(255, 255, 255, 0.00) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.hud_haxzer .hud_right .gift1 .gift_block {
+    width: 4.259vh;
+    height: 0.370vh;
+    background: #00BBFF;
+    border-radius: 0vh 0vh 2vh 2vh;
+    display: block;
+}
+
+.hud_haxzer .hud_right .gift1 .gift_ico {
+    width: 4.052vh;
+    height: 4.167vh;
+    background-size: cover;
+}
+
+.hud_haxzer .hud_right .gift1 .gift_info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.hud_haxzer .hud_right .gift1 .gift_info h1 {
+    color: #FFF;
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 0.926vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .gift1 .gift_info p {
+    color: #00BBFF;
+    font-family: Gilroy;
+    font-size: 0.926vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-shadow: 0px 0px 1.111vh #00BBFF;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .hud_check {
+    position: absolute;
+    right: 35.648vh;
+    bottom: 0vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_right .hud_check .check_head {
+    width: 13.889vh;
+    height: 2.778vh;
+    border-radius: 0.370vh 0.370vh 0px 0px;
+    border-bottom: 0.139vh solid rgba(0, 0, 0, 0.10);
+    background: #0D463F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFF;
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 0.926vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    z-index: 1;
+}
+
+.hud_haxzer .hud_right .hud_check .check_info {
+    display: flex;
+    flex-direction: column;
+    width: 13.889vh;
+    height: 11.75vh;
+    align-items: stretch;
+}
+
+.hud_haxzer .hud_right .hud_check .check_info .check_bg {
+    position: relative;
+    top: -11vh;
+}
+
+.hud_haxzer .hud_right .hud_check .check_info .chech_if {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6vh 1.019vh 0.6vh 1.019vh;
+    z-index: 1;
+    border-bottom: solid 1px #0000001a;
+}
+
+.hud_haxzer .hud_right .hud_check .check_info .chech_if p {
+    color: #fff;
+    font-family: Gilroy;
+    font-size: 0.941vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .hud_check .check_info .chech_if b {
+    color: #00BBFF;
+    text-align: right;
+    font-family: Gilroy;
+    font-size: 1vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.hud_haxzer .hud_right .hud_check .check_info .check_bg svg {
+    width: 13.8vh;
+    height: 13.75vh;
+}
+
+.hud_gps .money {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 1.204vh;
+}
+
+.hud_gps .money .nalmoney {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 1.204vh;
+}
+
+.hud_gps .money .bankmoney {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 1.204vh;
+}
+
+.hud_gps .money .nalmoney svg {
+    width: 1.667vh;
+    height: 1.667vh;
+    margin-right: 0.463vh;
+}
+
+.hud_gps .money .nalmoney p {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.40);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.hud_gps .money .nalmoney p.moneypush {
+    margin-left: 0.463vh;
+    font-size: 1.111vh;
+}
+
+.hud_gps .money .bankmoney svg {
+    width: 1.667vh;
+    height: 1.667vh;
+    margin-right: 0.463vh;
+}
+
+.hud_gps .money .bankmoney p {
+    color: #FFF;
+    text-align: right;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.40);
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.hud_gps .money .bankmoney p.moneypush {
+    margin-left: 0.463vh;
+    font-size: 1.111vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .gps_info svg {
+    width: 1.667vh;
+    height: 1.667vh;
+    margin-right: 1.759vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .gps_info .gps_left {
+    display: flex;
+    flex-direction: column;
+}
+
+.greenzone {
+    text-align: center;
+    border-radius: 5px;
+    background-color: #2323239c;
+    width: 118px;
+    height: 27px;
+    margin-top: 0vh;
+    margin-right: 1vh;
+}
+
+.greenzone p {
+    color: #ffffff;
+    font-family: SF Pro Display;
+    font-size: 1.481vh;
+    font-style: normal;
+font-weight: 400 !important;
+    line-height: normal;
+    margin-bottom: 0vh;
+    margin-top: 0vh;
+}
+
+.greenzone b {
+    color: #fff;
+font-weight: 400 !important;
+    position: absolute;
+    top: 0vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .logosr {
+    margin-bottom: 0.556vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .logosr img {
+    width: 11.574vh;
+    height: 4.630vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serverid {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serveronline {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    margin-left: 1.944vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serverid p {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    color: #fff;
+    text-align: right;
+    text-shadow: 0px 0px 0.370vh rgba(0, 0, 0, 0.40);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serverid span {
+    color: rgba(255, 255, 255, 0.83);
+    text-align: right;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-top: 0.185vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serverid p svg {
+    width: 1.759vh;
+    height: 1.759vh;
+    margin-left: 0.278vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serveronline p {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    color: #fff;
+    text-align: right;
+    text-shadow: 0px 0px 0.37vh rgba(0, 0, 0, 0.40);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serveronline span {
+    color: rgba(255, 255, 255, 0.83);
+    text-align: right;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-top: 0.185vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serveronline p b {
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+}
+
+.hud_haxzer .hud_right .playerinfo .topinfo .infosr .serveronline p svg {
+    width: 1.759vh;
+    height: 1.759vh;
+    margin-left: 0.278vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .weapons img {
+    height: 2.852vh;
+    border-radius: 2px;
+    background: rgba(16, 21, 24, 0.50);
+    margin: 0.463vh 0vh;
+}
+
+.hud_haxzer .hud_right .playerinfo .bottominfo .weapons p svg {
+    width: 1.481vh;
+    height: 1.481vh;
+    margin-right: 0.556vh;
+}
+
+.hud_haxzer .hud_center .annon {
+    margin-top: 2.037vh;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_center .annon .bgicon {
+    width: 7.593vh;
+    height: 5.556vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hud_haxzer .hud_center .annon .bgname {
+    display: flex;
+    margin-top: 1.574vh;
+    border-radius: 6px;
+    width: 19.907vh;
+    height: 2.778vh;
+    border: 0.1vh solid #ffffff21;
+    background: #ffffff21;
+    justify-content: center;
+    align-items: center;
+}
+
+.hud_haxzer .hud_center .annon span {
+    margin-top: 1.019vh;
+    width: 21.019vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    align-content: center;
+    flex-wrap: nowrap;
+    color: rgba(255, 255, 255, 1);
+    text-align: center;
+    text-shadow: 0px 0px 0.833vh rgba(0, 0, 0, 0.55);
+    font-family: SF Pro Display;
+    font-size: 1.111vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+}
+
+.hud_haxzer .hud_center .annon .bgicon svg {
+    height: 5.926vh;
+    width: 5.926vh;
+}
+
+.hud_haxzer .hud_center .annon .bgname .nameannon {
+    width: 14.722vh;
+    height: 2.778vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.556vh;
+    border: 0.1vh solid #00BBFF;
+    background: #00BBFF;
+}
+
+.hud_haxzer .hud_center .annon .bgname .nameannon p {
+    color: #FFF;
+    text-align: center;
+    font-family: SF Pro Display;
+    font-size: 1.389vh;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info p {
+    display: flex;
+    color: #FFF;
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.039vh;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info p svg {
+    margin-right: 1.759vh;
+    width: 1.667vh;
+    height: 1.667vh;
+}
+
+.hud_haxzer .hud_left .hud_gps .data_info p b {
+    color: rgba(255, 255, 255, 0.75);
+    font-family: SF Pro Display;
+    font-size: 1.296vh;
+    font-style: normal;
+font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.039vh;
+    margin-left: 0.4vh;
+}
+
+.hudevo__radio {
+    position: absolute;
+    bottom: 22vh;
+    right: 4vh;
+}

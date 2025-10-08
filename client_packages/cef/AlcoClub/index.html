@@ -1,0 +1,125 @@
+<html>
+<head>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/help.css">
+    <script type="text/javascript" src="js/library/jquery.js"></script>
+    <script type="text/javascript" src="js/library/vue.js"></script>
+    <script type="text/javascript" src="js/library/rage-rpc.min.js"></script>
+    <script type="text/javascript" src="js/library/preventSelection.js"></script>
+    <script type="text/javascript" src="js/library/Chart.min.js"></script>
+    <script type="text/javascript" src="js/library/rangeslider.min.js"></script>
+    <script type="text/javascript" src="js/library/progressbar.min.js"></script>
+    <script type="text/javascript" src="js/library/vue-color.min.js"></script>
+    <script type="text/javascript" src="js/library/serverAPI.js"></script>
+    <script type="text/javascript" src="js/library/binderKeyInfo.js"></script>
+    <script type="text/javascript" src="js/library/script.js"></script>
+    
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body scroll="no" style="overflow: hidden;">
+
+    <style></style>
+
+    <div id="club_menu_by_ale">
+    <template>
+        <div class="content-block center">
+            <div class="yk-block" style="background: radial-gradient(122.31% 217.44% at 1.56% 94.83%, 0%, #121720 100%); width: 800px;">
+                <div class="yk-tab-block-h">
+                    <button class="yk-tab-button active">
+                        <span class="yk-tab-button-text">Клуб - Vanilla Unicorn</span>
+                    </button>
+                    <svg @click="close()" class="ml-auto" width="14" height="14" viewBox="0 0 14 14">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.41425 7.00025L13.7072 1.70725C14.0982 1.31625 14.0982 0.68425 13.7072 0.29325C13.3162 -0.09775 12.6842 -0.09775 12.2933 0.29325L7.00025 5.58625L1.70725 0.29325C1.31625 -0.09775 0.68425 -0.09775 0.29325 0.29325C-0.09775 0.68425 -0.09775 1.31625 0.29325 1.70725L5.58625 7.00025L0.29325 12.2933C-0.09775 12.6842 -0.09775 13.3162 0.29325 13.7072C0.48825 13.9022 0.74425 14.0002 1.00025 14.0002C1.25625 14.0002 1.51225 13.9022 1.70725 13.7072L7.00025 8.41425L12.2933 13.7072C12.4882 13.9022 12.7443 14.0002 13.0002 14.0002C13.2562 14.0002 13.5122 13.9022 13.7072 13.7072C14.0982 13.3162 14.0982 12.6842 13.7072 12.2933L8.41425 7.00025Z" fill="#4D5E77"/>
+                    </svg>                        
+                </div>
+            </div>
+    
+            <div class="yk-block yk-content mt-10" style="width: 780px;">
+                <div class="yk-scroll" style="height: 484px;">
+                    <div style="display: inline-block; width: 239px; height: 140px; background: hsla(0,0%,7%,.9); border: 1px solid #010101; border-radius: 6px; margin: 5px 5px 50px 5px; position: relative;">
+                        <div class="d-flex center-align" style="position: absolute; top: 5px; left: 5px;">       
+			    <div class="yk-text w-5 s-14 mk-4">Текила</div>
+                        </div>
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                            <img src="img/tequila.svg" style="max-height: 80px; max-width: 100px;">
+                        </div>
+                        <div style="position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); width: 100%;">
+                            <div class="yk-text1 w-5 s-12 ml-5 text-center">Цена:</div>
+			    <div class="yk-text1 w-6 s-14 ml-5 text-center">3.500.000$</div>
+                        </div>
+                        <div style="position: absolute; bottom: -5px; left: 51%; transform: translate(-51%, 100%); width: 100%; display: flex;">
+                            <button @click="buyTequila()" class="yk-btn s-15 p-5-15 w-100">Купить</button>
+                        </div>
+                    </div>
+                    <div style="display: inline-block; width: 239px; height: 140px; background: hsla(0,0%,7%,.9); border: 1px solid #010101; border-radius: 6px; margin: 5px 5px 50px 5px; position: relative;">
+                        <div class="d-flex center-align" style="position: absolute; top: 5px; left: 5px;">       
+			    <div class="yk-text w-5 s-14 mk-4">Виски</div>
+                        </div>
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                            <img src="img/whiskey.svg" style="max-height: 80px; max-width: 100px;">
+                        </div>
+                        <div style="position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); width: 100%;">
+                            <div class="yk-text1 w-5 s-12 ml-5 text-center">Цена:</div>
+			    <div class="yk-text1 w-6 s-14 ml-5 text-center">7.500.000$</div>
+                        </div>
+                        <div style="position: absolute; bottom: -5px; left: 51%; transform: translate(-51%, 100%); width: 100%; display: flex;">
+                            <button @click="buyWhiskey()" class="yk-btn s-15 p-5-15 w-100">Купить</button>
+                        </div>
+                    </div>
+                    <div style="display: inline-block; width: 239px; height: 140px; background: hsla(0,0%,7%,.9); border: 1px solid #010101; border-radius: 6px; margin: 5px 5px 50px 5px; position: relative;">
+                        <div class="d-flex center-align" style="position: absolute; top: 5px; left: 5px;">       
+			    <div class="yk-text w-5 s-14 mk-4">Водка</div>
+                        </div>
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                            <img src="img/vodka.svg" style="max-height: 80px; max-width: 100px;">
+                        </div>
+                        <div style="position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); width: 100%;">
+                            <div class="yk-text1 w-5 s-12 ml-5 text-center">Цена:</div>
+			    <div class="yk-text1 w-6 s-14 ml-5 text-center">12.500.000$</div>
+                        </div>
+                        <div style="position: absolute; bottom: -5px; left: 51%; transform: translate(-51%, 100%); width: 100%; display: flex;">
+                            <button @click="buyVodka()" class="yk-btn s-15 p-5-15 w-100">Купить</button>
+                        </div>
+                  </div>
+            </div>
+        </div>
+    </template>
+    </div>
+    
+    <script>
+const govWorkShopMenu = new MenuManager("club_menu_by_ale", {data: {id: -1, items: []}, methods: {
+ async buyTequila() {
+  try {
+    mp.trigger("client::buyTequila");
+  } catch (a) {
+    serverAPI.notifyError(a);
+  }
+}, async buyWhiskey() {
+  try {
+    mp.trigger("client::buyWhiskey");
+  } catch (a) {
+    serverAPI.notifyError(a);
+  }
+}, async buyVodka() {
+  try {
+    mp.trigger("client::buyVodka");
+  } catch (a) {
+    serverAPI.notifyError(a);
+  }
+}, close() {
+  try {
+  window.close();
+  mp.trigger("client::closeClubMenu");
+  } catch (a) {
+    serverAPI.notifyError(a);
+  }
+}}, load(a) {
+  this.id = a.id, this.items = a.items;
+}, close() {}});
+</script>
+
+</html>
+</head>

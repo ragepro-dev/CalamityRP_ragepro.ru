@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "NeptuneEvo": {
+      "commandName": "Executable",
+      "executablePath": "D:\\RAGEMP\\Calamity Coinserver\\ragemp-server.exe",
+      "workingDirectory": "D:\\RAGEMP\\Calamity Coinserver",
+      "environmentVariables": {
+        "Ключ": ""
+      },
+      "sqlDebugging": false,
+      "nativeDebugging": false
+    }
+  }
+}

@@ -1,0 +1,40 @@
+.hud_quest{
+    margin-top: 3.5vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #232323;
+    border-radius: 6px;
+
+    width: 359px;
+    height: 144px;
+
+    font-size: 1.376597836774828vh;
+
+    margin-left: auto;
+    margin-right: 0vh;
+}
+.hud_quest_top{
+    display: flex;
+    flex-direction: column;
+
+    background: linear-gradient(360deg, rgba(27, 103, 147, 0.25) 25.68%, rgba(27, 147, 125, 0) 104.05%);
+    border-bottom: #1095b6 0.19799410029498525vh solid;
+    
+    width: 359px;
+    height: 50px;
+
+    justify-content: center;
+    margin-right: -0.1vh;
+}
+.hud_quest_bottom{
+    font-weight: 300;
+
+    justify-content: center;
+    margin-right: 10vh;
+    width: 210px;
+    
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,147 @@
+<html>
+<head>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/help.css">
+    <script type="text/javascript" src="js/jquery.js"></script>
+    <script type="text/javascript" src="js/vue.js"></script>
+    <script type="text/javascript" src="js/rage-rpc.min.js"></script>
+    <script type="text/javascript" src="js/preventSelection.js"></script>
+    <script type="text/javascript" src="js/Chart.min.js"></script>
+    <script type="text/javascript" src="js/rangeslider.min.js"></script>
+    <script type="text/javascript" src="js/progressbar.min.js"></script>
+    <script type="text/javascript" src="js/vue-color.min.js"></script>
+    <script type="text/javascript" src="js/serverAPI.js"></script>
+    <script type="text/javascript" src="js/binderKeyInfo.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+    
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body scroll="no" style="overflow: hidden;">
+    <div id="faction_prison_arrest">
+        <div class="content-block center yk-scale-def">
+            <div class="yk-block" style="background: radial-gradient(122.31% 217.44% at 1.56% 94.83%, 0%, #121720 100%); width: 800px;">
+                <div class="yk-tab-block-h">
+                    <button @click="openTab(0)" class="yk-tab-button" :class="{'active': tab === 0}">
+                        <svg class="yk-tab-button-ico" width="24" height="24" viewBox="0 0 24 24">
+                            <path d="M9.77778 4.88892H4.44444C3.46244 4.88892 2.66667 5.6848 2.66667 6.66669V9.12047C1.04233 10.4236 0 12.4221 0 14.6667C0 18.594 3.18383 21.7778 7.11111 21.7778C8.2795 21.7778 9.37911 21.4907 10.3516 20.9914C9.842 20.2602 9.45633 19.4394 9.21417 18.5577C8.58506 18.8994 7.87567 19.1111 7.11111 19.1111C4.66033 19.1111 2.66667 17.1175 2.66667 14.6667C2.66667 12.2822 4.55833 10.3455 6.91772 10.2417L6.93339 10.2222H10.2923L10.2997 10.2144C10.9991 10.1736 11.5556 9.59875 11.5556 8.88892V6.66669C11.5556 5.68486 10.7596 4.88892 9.77778 4.88892ZM7.11111 20C7.35656 20 7.55556 20.199 7.55556 20.4445C7.55556 20.6899 7.35656 20.8889 7.11111 20.8889C6.86567 20.8889 6.66667 20.6899 6.66667 20.4445C6.66667 20.199 6.86567 20 7.11111 20ZM7.11111 8.44447C6.62 8.44447 6.22222 8.04647 6.22222 7.55558C6.22222 7.06469 6.62 6.66669 7.11111 6.66669C7.602 6.66669 8 7.06469 8 7.55558C8 8.04647 7.602 8.44447 7.11111 8.44447Z"/>
+                            <path d="M16.8893 2.42578H15.1115C15.1043 2.42578 15.0976 2.42784 15.0904 2.42784C15.0987 2.35945 15.1115 2.29256 15.1115 2.22211C15.1115 1.24422 14.3114 0.444336 13.3337 0.444336H11.5559C11.0223 0.444336 10.547 0.687614 10.2206 1.06306C9.89403 0.687614 9.41898 0.444336 8.88514 0.444336H7.10737C6.1297 0.444336 5.32959 1.24422 5.32959 2.22211C5.32959 3.19995 6.1297 3.99995 7.10737 3.99995H8.88514C9.41903 3.99995 9.89403 3.75667 10.2206 3.38117C10.547 3.75667 11.0223 3.99989 11.5559 3.99989H13.3337C13.3409 3.99989 13.3474 3.99795 13.3545 3.99772C13.3465 4.06606 13.3337 4.13317 13.3337 4.20356C13.3337 5.18134 14.1336 5.98134 15.1115 5.98134H16.8893C17.8669 5.98134 18.667 5.18134 18.667 4.20356C18.667 3.22578 17.8669 2.42578 16.8893 2.42578ZM8.88514 3.111H7.10737C6.61737 3.111 6.21848 2.71222 6.21848 2.22211C6.21848 1.732 6.61737 1.33322 7.10737 1.33322H8.88514C9.37537 1.33322 9.77403 1.732 9.77403 2.22211C9.77403 2.71228 9.37537 3.111 8.88514 3.111ZM13.3337 3.111H11.5559C11.0657 3.111 10.667 2.71222 10.667 2.22211C10.667 1.732 11.0657 1.33322 11.5559 1.33322H13.3337C13.8237 1.33322 14.2226 1.732 14.2226 2.22211C14.2226 2.71228 13.8237 3.111 13.3337 3.111ZM16.8893 5.0925H15.1115C14.6213 5.0925 14.2226 4.69372 14.2226 4.20361C14.2226 3.7135 14.6213 3.31472 15.1115 3.31472H16.8893C17.3793 3.31472 17.7781 3.7135 17.7781 4.20361C17.7781 4.69372 17.3793 5.0925 16.8893 5.0925Z"/>
+                            <path d="M22.0376 11.5488C21.6954 12.3361 20.9117 12.889 20.0001 12.889H19.5281C20.6173 13.6998 21.3334 14.9856 21.3334 16.4445C21.3334 18.8953 19.3397 20.889 16.8889 20.889C14.4382 20.889 12.4445 18.8953 12.4445 16.4445C12.4445 14.0601 14.3362 12.1233 16.6956 12.0196L16.7112 12.0001H20.0702L20.0776 11.9923C20.7769 11.9514 21.3334 11.3766 21.3334 10.6667V8.44453C21.3334 7.46264 20.5374 6.66675 19.5556 6.66675H14.2223C13.2403 6.66675 12.4445 7.46264 12.4445 8.44453V10.8983C10.8202 12.2015 9.77783 14.2 9.77783 16.4445C9.77783 20.3718 12.9617 23.5556 16.8889 23.5556C20.8162 23.5556 24.0001 20.3718 24.0001 16.4445C24.0001 14.5453 23.2509 12.8242 22.0376 11.5488ZM16.8889 8.44453C17.3798 8.44453 17.7778 8.84253 17.7778 9.33342C17.7778 9.82431 17.3798 10.2223 16.8889 10.2223C16.3978 10.2223 16.0001 9.82431 16.0001 9.33342C16.0001 8.84253 16.3978 8.44453 16.8889 8.44453ZM16.8889 22.6668C16.6435 22.6668 16.4445 22.4678 16.4445 22.2223C16.4445 21.9769 16.6435 21.7779 16.8889 21.7779C17.1344 21.7779 17.3334 21.9769 17.3334 22.2223C17.3334 22.4678 17.1344 22.6668 16.8889 22.6668Z"/>
+                        </svg>                            
+                        <span class="yk-tab-button-text">АРЕСТ</span>
+                    </button>
+                    <svg @click="close()" class="ml-auto" width="14" height="14" viewBox="0 0 14 14">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.41425 7.00025L13.7072 1.70725C14.0982 1.31625 14.0982 0.68425 13.7072 0.29325C13.3162 -0.09775 12.6842 -0.09775 12.2933 0.29325L7.00025 5.58625L1.70725 0.29325C1.31625 -0.09775 0.68425 -0.09775 0.29325 0.29325C-0.09775 0.68425 -0.09775 1.31625 0.29325 1.70725L5.58625 7.00025L0.29325 12.2933C-0.09775 12.6842 -0.09775 13.3162 0.29325 13.7072C0.48825 13.9022 0.74425 14.0002 1.00025 14.0002C1.25625 14.0002 1.51225 13.9022 1.70725 13.7072L7.00025 8.41425L12.2933 13.7072C12.4882 13.9022 12.7443 14.0002 13.0002 14.0002C13.2562 14.0002 13.5122 13.9022 13.7072 13.7072C14.0982 13.3162 14.0982 12.6842 13.7072 12.2933L8.41425 7.00025Z" fill="#4D5E77"/>
+                    </svg>                        
+                </div>
+            </div>
+
+            <div v-if="tab === 0" class="d-flex yk-block mt-10" style="width: 800px; height: 529px;">
+                <div class="d-flex yk-content-20 flex-1">
+                    <div class="d-flex column flex-1 p-10">
+                        <div class="yk-text w-6 s-13 upper yk-color-gray">Порядковый номер заключенного (ID):</div>
+                        <div class="yk-input-block mt-10">
+                            <input class="yk-input" v-model="arrest.localId" placeholder="Порядковый номер заключенного (ID)">
+                        </div>
+                        <div class="yk-text w-6 s-13 upper yk-color-gray mt-20">Cтатья:</div>
+                        <div class="yk-input-block mt-10">
+                            <input class="yk-input" v-model="arrest.article" placeholder="Cтатья">
+                        </div>
+                        <div class="yk-text w-6 s-13 upper yk-color-gray mt-20">Время, минута:</div>
+                        <div class="yk-input-block mt-10">
+                            <input class="yk-input" v-model="arrest.time" placeholder="Время, минута">
+                        </div>
+                        <div class="d-flex mt-auto">
+                            <button @click="tryArrest()" class="yk-btn s-18 flex-1" :disabled="waitRequest">Подтвердить</button>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-1 p-10" style="position: relative;">
+                        <img src="./images/person.png" class="flex-1">
+                        <img v-if="arrest.complete" src="http://files.gta5rp.com/UI/prisonMenu/busted.png" style="position: absolute; bottom: -5%; left: 50%; transform: translateX(-50%);">
+                    </div>
+                </div>
+            </div>
+    
+    <script>
+const factionPrisonArrestMenu = new MenuManager("faction_prison_arrest", {data: {permissionArrest: false, permissionList: false, permissionFree: false, permissionTransfer: false, permissionChangeTime: false, hasAnyPermission: false, enableTabBlock: true, tab: 0, prisonerList: [], prisonerData: {id: 0, name: "", social: "", jailTime: "", jailTimeIn: "", jailTypeId: 0, reason: "", arrestLog: []}, arrest: {localId: "", article: "", time: "", complete: false}, waitRequest: false}, methods: {openTab(a) {
+  this.tab = a;
+}, async openPrisonerData(a) {
+  if (!this.waitRequest) {
+    this.waitRequest = true;
+    try {
+      const b = await serverAPI.getAsync("server_faction_prison_getPrisoner", a.id);
+      this.convertPrisonerData(b), this.tab = -1, this.enableTabBlock = false;
+    } catch (a) {
+      serverAPI.notifyError(a);
+    }
+    this.waitRequest = false;
+  }
+}, async closePrisonerData() {
+  return this.hasAnyPermission ? (this.enableTabBlock = true, void (this.tab = 1)) : void mp.trigger("client.jail.form.close.menu");
+}, async tryFreePrisoner(a) {
+  if (!this.waitRequest) {
+    this.waitRequest = true;
+    try {
+      await serverAPI.getAsync("server_faction_prison_freePrisoner", a), mp.trigger("client.jail.form.close.menu");
+    } catch (a) {
+      serverAPI.notifyError(a);
+    }
+    this.waitRequest = false;
+  }
+}, async tryTransferPrisoner(a) {
+  if (!this.waitRequest) {
+    this.waitRequest = true;
+    try {
+      await serverAPI.getAsync("server_faction_prison_transferPrisoner", a), this.prisonerData.jailTypeId = 1;
+    } catch (a) {
+      serverAPI.notifyError(a);
+    }
+    this.waitRequest = false;
+  }
+}, async tryChangePrisonerTime(a) {
+  this.waitRequest || (serverAPI.send("server_faction_prison_changeTime", a), mp.trigger("client.jail.form.close"));
+}, convertPrisonerData(a) {
+  this.prisonerData.id = a[0], this.prisonerData.name = a[1], this.prisonerData.social = a[2], this.prisonerData.jailTime = this.convertTime(a[3]), this.prisonerData.jailTimeIn = this.convertTime(a[4]), this.prisonerData.reason = a[5], this.prisonerData.jailTypeId = a[6], this.prisonerData.arrestLog = a[7];
+}, convertTime(a) {
+  var b = Math.floor;
+  const c = b(a / 3600), d = b((a - 60 * (60 * c)) / 60);
+  if (0 < c && 0 < d) return `${c} ч ${d} мин`;
+  return 0 < d ? `${d} мин` : `${a} сек`;
+}, selectAnyTab() {
+  if (this.permissionArrest) return this.tab = 0;
+  return this.permissionList ? this.tab = 1 : void (this.tab = 999);
+}, close(){
+  mp.trigger("client.jail.form.close.menu");
+},async tryArrest() {
+  if (!this.waitRequest) {
+    this.waitRequest = true;
+    try {
+      var localId = this.arrest.localId;
+      var article = this.arrest.article;
+      var time = this.arrest.time;
+      if (localId.length < 1) mp.trigger('notify', 1, 9, translateText("Значение не может быть меньше 1"), 3000), return;
+      if (article.length < 1) mp.trigger('notify', 1, 9, translateText("Значение не может быть меньше 1"), 3000), return;
+      if (time.length < 1) mp.trigger('notify', 1, 9, translateText("Значение не может быть меньше 1"), 3000), return;
+      if (time.length >= 241) mp.trigger('notify', 1, 9, translateText("Вы не можете посадить игрока более чем на 240 минут"), 3000), return;
+
+      await mp.trigger("client.jail.server", localId, article, time);
+      const a = new Audio("http://files.gta5rp.com/UI/prisonMenu/stamp.mp3");
+      a.volume = 1, a.loop = false, a.play(), setTimeout(() => {
+        this.arrest.complete = true, setTimeout(() => {
+            mp.trigger("client.jail.form.close.menu");
+        }, 2e3);
+      }, 100);
+    } catch (a) {
+      this.waitRequest = false, serverAPI.notifyError(a);
+    }
+  }
+}}, load(a) {
+  this.waitRequest = false, this.permissionArrest = !!a.permissionArrest, this.permissionList = !!a.permissionList, this.permissionFree = !!a.permissionFree, this.permissionTransfer = !!a.permissionTransfer, this.permissionChangeTime = !!a.permissionChangeTime, this.hasAnyPermission = this.permissionArrest || this.permissionList || this.permissionFree || this.permissionTransfer, this.enableTabBlock = this.hasAnyPermission, this.selectAnyTab(), this.prisonerList = Array.isArray(a.prisonerList) ? a.prisonerList.map(a => ({id: a[0], name: a[1], jailTime: this.convertTime(a[2]), jailTimeIn: this.convertTime(a[3]), jailType: 0 === a[4] ? "Следственный изолятор" : "Федеральная тюрьма"})) : [], a.docData && (this.tab = -1, this.enableTabBlock = false, this.convertPrisonerData(a.docData)), this.arrest.localId = "", this.arrest.article = "", this.arrest.time = "", this.arrest.complete = false;
+}, close() {}, mounted() {}});
+    </script>
+
+
+</body>
+</html>

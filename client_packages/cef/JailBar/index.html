@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/jail.css">
+    <title>Jail Menu Bar</title>
+</head>
+
+<style>
+    [v-cloak] {
+        display: none;
+    }
+</style>
+
+<body>
+    <div id="jail" v-cloak v-if="Opened">
+        <div class="jail">
+            <h1>Вы наказаны за нарушение правил сервера.</h1>
+            <div class="jail_inform">
+                <div class="jail_inform_text">
+                    <span>Администратор:</span><span style="color: #FFF;">   {{jailadmin}}</span>
+                </div>
+                <div class="jail_inform_text">
+                    <span>Причина:</span><span style="color: #FFF;">   {{jailreason}}</span>
+                <div class="jail_inform_text">
+                    <span>Осталось:</span><span style="color: #FFF;">   {{jailtime}} минут</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12"></script>
+    <script src="./js/jail.js"></script>
+</body>
+</html>

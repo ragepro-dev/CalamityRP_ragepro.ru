@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\interface\\build\\bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\interface\\build\\bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\epic-attachments\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\epic-attachments\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\Hud\\js\\main.8daaa878.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\cef\\Hud\\js\\main.8daaa878.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\deathscreen\\js\\main.c87c12bf.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\cef\\deathscreen\\js\\main.c87c12bf.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\deathscreen\\js\\i18n.ru.d79e2bea.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\cef\\deathscreen\\js\\i18n.ru.d79e2bea.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\Banned\\js\\main.6139be12.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\cef\\Banned\\js\\main.6139be12.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\attachment\\sync.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:client_packages\\attachment\\sync.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bundle.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\interface\\build\\bundle.js",
+              "RelativeDocumentMoniker": "client_packages\\interface\\build\\bundle.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\interface\\build\\bundle.js",
+              "RelativeToolTip": "client_packages\\interface\\build\\bundle.js",
+              "ViewState": "AgIAADLGBAAAAAAAAIAwwErGBAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-21T23:44:57.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\epic-attachments\\index.js",
+              "RelativeDocumentMoniker": "client_packages\\epic-attachments\\index.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\epic-attachments\\index.js",
+              "RelativeToolTip": "client_packages\\epic-attachments\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-21T23:44:18.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.8daaa878.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\Hud\\js\\main.8daaa878.js",
+              "RelativeDocumentMoniker": "client_packages\\cef\\Hud\\js\\main.8daaa878.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\Hud\\js\\main.8daaa878.js",
+              "RelativeToolTip": "client_packages\\cef\\Hud\\js\\main.8daaa878.js",
+              "ViewState": "AgIAAAsAAAAAAAAAAIAwwCAAAADGTAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-21T23:44:13.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.c87c12bf.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\deathscreen\\js\\main.c87c12bf.js",
+              "RelativeDocumentMoniker": "client_packages\\cef\\deathscreen\\js\\main.c87c12bf.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\deathscreen\\js\\main.c87c12bf.js",
+              "RelativeToolTip": "client_packages\\cef\\deathscreen\\js\\main.c87c12bf.js",
+              "ViewState": "AgIAAMdQAAAAAAAAAIAwwNxQAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-21T23:44:08.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "i18n.ru.d79e2bea.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\deathscreen\\js\\i18n.ru.d79e2bea.js",
+              "RelativeDocumentMoniker": "client_packages\\cef\\deathscreen\\js\\i18n.ru.d79e2bea.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\deathscreen\\js\\i18n.ru.d79e2bea.js",
+              "RelativeToolTip": "client_packages\\cef\\deathscreen\\js\\i18n.ru.d79e2bea.js",
+              "ViewState": "AgIAAJpoAAAAAAAAAIAwwK9oAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-21T23:44:04.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.6139be12.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\Banned\\js\\main.6139be12.js",
+              "RelativeDocumentMoniker": "client_packages\\cef\\Banned\\js\\main.6139be12.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\cef\\Banned\\js\\main.6139be12.js",
+              "RelativeToolTip": "client_packages\\cef\\Banned\\js\\main.6139be12.js",
+              "ViewState": "AgIAAMdQAAAAAAAAAIAwwNxQAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-21T23:44:01.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "sync.js",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\attachment\\sync.js",
+              "RelativeDocumentMoniker": "client_packages\\attachment\\sync.js",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Calamity RP\\client_packages\\attachment\\sync.js",
+              "RelativeToolTip": "client_packages\\attachment\\sync.js",
+              "ViewState": "AgIAANsAAAAAAAAAAIAwwPAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-21T23:43:49.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
